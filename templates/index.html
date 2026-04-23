@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="江苏大运河文化遗产口述史数字档案 — 基于 Web GIS 的交互式数字人文平台">
+    <title>江苏大运河文化遗产 · 口述史数字档案</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <header id="main-header">
+        <div class="header-content">
+            <div class="logo-group">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 40 40" fill="none"><path d="M5 30Q10 20 15 25Q20 30 25 20Q30 10 35 15" stroke="#3B82F6" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M5 25Q10 15 15 20Q20 25 25 15Q30 5 35 10" stroke="#60A5FA" stroke-width="1.5" fill="none" stroke-linecap="round" opacity=".6"/><circle cx="15" cy="22" r="2" fill="#D4A853"/><circle cx="28" cy="14" r="2" fill="#D4A853"/></svg>
+                </div>
+                <div class="logo-text">
+                    <h1>江苏大运河文化遗产</h1>
+                    <p class="subtitle">口述史数字档案 ORAL HISTORY ARCHIVE</p>
+                </div>
+            </div>
+            <div class="header-center">
+                <div class="search-box" id="search-box">
+                    <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    <input type="text" id="search-input" placeholder="搜索口述史…" autocomplete="off">
+                    <div id="search-results" class="search-results hidden"></div>
+                </div>
+            </div>
+            <nav class="header-nav">
+                <button id="btn-stats" class="nav-btn" title="数据统计">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="12" width="4" height="9" rx="1"/><rect x="10" y="7" width="4" height="14" rx="1"/><rect x="17" y="3" width="4" height="18" rx="1"/></svg>
+                    <span>统计</span>
+                </button>
+                <button id="btn-about" class="nav-btn" title="关于">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                    <span>关于</span>
+                </button>
+                <a href="/admin" class="nav-btn" title="管理后台">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15a3 3 0 100-6 3 3 0 000 6z"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+                    <span>管理</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="app-main">
+        <section id="map-section">
+            <div id="map"></div>
+            <div id="map-overlay-stats" class="map-overlay hidden">
+                <div class="overlay-header"><h3>📊 数据概览</h3><button class="overlay-close">&times;</button></div>
+                <div id="stats-content" class="overlay-body"><div class="loading-spinner"></div></div>
+            </div>
+            <div id="map-overlay-about" class="map-overlay hidden">
+                <div class="overlay-header"><h3>ℹ️ 关于本项目</h3><button class="overlay-close">&times;</button></div>
+                <div class="overlay-body">
+                    <p>本平台是<strong>江苏大运河文化遗产保护与口述史数字化</strong>研究项目的交互式展示系统。</p>
+                    <p>通过 Web GIS 技术，将田野调查中采集的口述史料与地理空间数据关联，实现"以图索史、以史观地"。</p>
+                    <div class="about-divider"></div>
+                    <p class="about-meta">🏛️ 大运河数字人文研究中心<br>📅 数据更新：2024年12月</p>
+                </div>
+            </div>
+        </section>
+
+        <aside id="info-panel">
+            <div id="panel-welcome" class="panel-state active">
+                <div class="welcome-icon">
+                    <svg viewBox="0 0 80 80" fill="none"><path d="M10 55Q20 35 30 45Q40 55 50 35Q60 15 70 25" stroke="#3B82F6" stroke-width="3" fill="none" stroke-linecap="round"><animate attributeName="d" values="M10 55Q20 35 30 45Q40 55 50 35Q60 15 70 25;M10 50Q20 40 30 40Q40 40 50 40Q60 40 70 30;M10 55Q20 35 30 45Q40 55 50 35Q60 15 70 25" dur="4s" repeatCount="indefinite"/></path><circle cx="30" cy="42" r="4" fill="#D4A853" opacity=".8"><animate attributeName="cy" values="42;38;42" dur="4s" repeatCount="indefinite"/></circle><circle cx="55" cy="33" r="4" fill="#D4A853" opacity=".8"><animate attributeName="cy" values="33;37;33" dur="4s" repeatCount="indefinite"/></circle></svg>
+                </div>
+                <h2>探索大运河</h2>
+                <p>点击地图上的<strong>运河河段</strong>或<strong>遗产点位</strong>，查阅关联的口述史资料</p>
+                <div class="legend">
+                    <div class="legend-item"><span class="legend-line"></span><span>运河河段</span></div>
+                    <div class="legend-item"><span class="legend-dot heritage"></span><span>文化遗产点</span></div>
+                </div>
+            </div>
+            <div id="panel-loading" class="panel-state">
+                <div class="loading-spinner"></div><p>正在加载口述史资料…</p>
+            </div>
+            <div id="panel-content" class="panel-state">
+                <div class="panel-header">
+                    <button id="btn-back" class="back-btn" title="返回"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg></button>
+                    <div class="panel-title-group"><h2 id="panel-title"></h2><span id="panel-count" class="badge"></span></div>
+                </div>
+                <div id="stories-list" class="stories-list"></div>
+                <div id="story-detail" class="story-detail hidden">
+                    <button id="btn-back-list" class="back-link">← 返回列表</button>
+                    <article id="story-article">
+                        <h3 id="detail-title"></h3>
+                        <div class="detail-meta" id="detail-meta"></div>
+                        <div id="detail-media" class="detail-media hidden"></div>
+                        <div class="detail-content" id="detail-content"></div>
+                    </article>
+                </div>
+            </div>
+            <div id="panel-empty" class="panel-state">
+                <div class="empty-icon">📭</div><p>该地点暂无口述史资料</p>
+            </div>
+            <div id="panel-search" class="panel-state">
+                <div class="panel-header">
+                    <button id="btn-search-back" class="back-btn" title="返回"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg></button>
+                    <div class="panel-title-group"><h2 id="search-panel-title">搜索结果</h2><span id="search-count" class="badge"></span></div>
+                </div>
+                <div id="search-stories-list" class="stories-list"></div>
+            </div>
+        </aside>
+    </main>
+
+    <footer id="main-footer">
+        <p>© 2026 大运河数字人文研究中心 · 数据来源：口述史田野调查 · <a href="/admin" style="color:inherit;opacity:.6">管理后台</a></p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

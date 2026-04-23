@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "name": "江苏大运河文化遗产",
+  "crs": {"type":"name","properties":{"name":"urn:ogc:def:crs:EPSG::4326"}},
+  "features": [
+    {"type":"Feature","properties":{"id":"segment_xuzhou","name":"徐州段（不牢河—中运河）","type":"segment","description":"京杭大运河徐州段，全长约181公里。","length_km":181},"geometry":{"type":"LineString","coordinates":[[116.98,34.42],[117.06,34.38],[117.13,34.34],[117.20,34.29],[117.26,34.26],[117.34,34.24],[117.42,34.20],[117.50,34.15],[117.60,34.10]]}},
+    {"type":"Feature","properties":{"id":"segment_suqian","name":"宿迁段（中运河）","type":"segment","description":"京杭大运河宿迁段，途经皂河镇、宿迁市区，全长约112公里。","length_km":112},"geometry":{"type":"LineString","coordinates":[[117.60,34.10],[117.72,34.04],[117.88,33.98],[118.00,33.95],[118.15,33.90],[118.28,33.84],[118.43,33.75]]}},
+    {"type":"Feature","properties":{"id":"segment_huaian","name":"淮安段（里运河）","type":"segment","description":"京杭大运河淮安段，途经清口枢纽、清江大闸等重要水利遗产。","length_km":68},"geometry":{"type":"LineString","coordinates":[[118.43,33.75],[118.57,33.69],[118.70,33.65],[118.85,33.62],[118.98,33.58],[119.08,33.53],[119.13,33.50]]}},
+    {"type":"Feature","properties":{"id":"segment_yangzhou","name":"扬州段（里运河—邗沟）","type":"segment","description":"大运河发祥地，公元前486年吴王夫差开凿邗沟，途经高邮、邵伯等古镇。","length_km":143},"geometry":{"type":"LineString","coordinates":[[119.13,33.50],[119.20,33.36],[119.26,33.20],[119.30,33.05],[119.33,32.90],[119.36,32.75],[119.39,32.60],[119.42,32.45],[119.43,32.40]]}},
+    {"type":"Feature","properties":{"id":"segment_zhenjiang","name":"镇江段（谏壁—丹阳）","type":"segment","description":"古称江南运河北端，连接长江与太湖水系。","length_km":42},"geometry":{"type":"LineString","coordinates":[[119.43,32.40],[119.48,32.30],[119.53,32.20],[119.60,32.10],[119.70,32.00],[119.75,31.95]]}},
+    {"type":"Feature","properties":{"id":"segment_changzhou","name":"常州段（常州运河）","type":"segment","description":"穿越常州城区，沿岸有篦箕巷、青果巷等历史文化街区。","length_km":46},"geometry":{"type":"LineString","coordinates":[[119.75,31.95],[119.85,31.88],[119.95,31.82],[120.02,31.78],[120.10,31.76],[120.15,31.75]]}},
+    {"type":"Feature","properties":{"id":"segment_wuxi","name":"无锡段（无锡运河）","type":"segment","description":"清名桥历史文化街区是大运河沿线最具代表性的历史街区之一。","length_km":40},"geometry":{"type":"LineString","coordinates":[[120.15,31.75],[120.22,31.69],[120.28,31.63],[120.33,31.58],[120.38,31.54],[120.40,31.52]]}},
+    {"type":"Feature","properties":{"id":"segment_suzhou","name":"苏州段（苏州运河）","type":"segment","description":"贯穿苏州古城，沿线有盘门、虎丘等著名景点。","length_km":82},"geometry":{"type":"LineString","coordinates":[[120.40,31.52],[120.46,31.46],[120.53,31.40],[120.58,31.34],[120.62,31.30],[120.65,31.25]]}},
+    {"type":"Feature","properties":{"id":"point_qingkou","name":"清口枢纽","type":"heritage_point","description":"黄河、淮河、运河三水交汇处，世界文化遗产点。","category":"世界遗产点"},"geometry":{"type":"Point","coordinates":[119.05,33.62]}},
+    {"type":"Feature","properties":{"id":"point_shaobo","name":"邵伯古镇","type":"heritage_point","description":"东晋谢安在此筑埭治水，保留邵伯船闸群等水利遗产。","category":"历史古镇"},"geometry":{"type":"Point","coordinates":[119.36,32.73]}},
+    {"type":"Feature","properties":{"id":"point_gaoyou","name":"高邮盂城驿","type":"heritage_point","description":"中国规模最大、保存最完好的古代驿站，始建于明洪武八年。","category":"古代驿站"},"geometry":{"type":"Point","coordinates":[119.44,32.78]}},
+    {"type":"Feature","properties":{"id":"point_huaian_lock","name":"淮安清江大闸","type":"heritage_point","description":"始建于明永乐十三年，大运河上重要的水利调节设施。","category":"水利工程"},"geometry":{"type":"Point","coordinates":[119.01,33.58]}},
+    {"type":"Feature","properties":{"id":"point_wuxi_qingming","name":"无锡清名桥历史文化街区","type":"heritage_point","description":"以古运河为轴，两岸保存大量明清民居建筑。","category":"历史街区"},"geometry":{"type":"Point","coordinates":[120.31,31.56]}},
+    {"type":"Feature","properties":{"id":"point_suzhou_panmen","name":"苏州盘门","type":"heritage_point","description":"中国唯一保存完好的水陆城门，大运河苏州段标志性建筑。","category":"古城门"},"geometry":{"type":"Point","coordinates":[120.61,31.29]}}
+  ]
+}
