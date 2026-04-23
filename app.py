@@ -1,4 +1,4 @@
-"""大运河数字人文专题网站 — Flask 全栈后端 v2"""
+"""大运河数字人文专题网站 — Flask 全栈后端 v3"""
 import json
 import os
 import sqlite3
@@ -8,7 +8,8 @@ from pathlib import Path
 
 import pandas as pd
 from flask import (Flask, jsonify, render_template, request,
-                   send_from_directory, session, redirect, url_for, flash)
+                   send_from_directory, session, redirect, url_for, flash,
+                   Response)
 from werkzeug.utils import secure_filename
 
 BASE_DIR = Path(__file__).parent
@@ -51,8 +52,33 @@ def init_db_if_needed():
         )
     """)
     conn.execute("CREATE INDEX IF NOT EXISTS idx_map_id ON oral_histories(map_id)")
+    conn.execute("""
+        CREATE TABLE IF NOT EXISTS activity_log (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            action TEXT NOT NULL,
+            target_type TEXT,
+            target_id INTEGER,
+            detail TEXT,
+            created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+        )
+    """)
+    conn.execute("CREATE INDEX IF NOT EXISTS idx_log_time ON activity_log(created_at)")
     conn.commit()
     conn.close()
+
+
+def log_activity(action, target_type=None, target_id=None, detail=None):
+    """记录操作日志"""
+    try:
+        conn = get_db()
+        conn.execute(
+            "INSERT INTO activity_log (action, target_type, target_id, detail) VALUES (?,?,?,?)",
+            (action, target_type, target_id, detail)
+        )
+        conn.commit()
+        conn.close()
+    except Exception:
+        pass
 
 
 # ==================== 认证 ====================
@@ -133,6 +159,33 @@ def api_search():
     return jsonify({"query": q, "count": len(rows), "results": [dict(r) for r in rows]})
 
 
+@app.route("/api/timeline")
+def api_timeline():
+    """时间线数据：按采访日期排序的所有口述史"""
+    conn = get_db()
+    rows = conn.execute(
+        "SELECT id, map_id, title, interviewee, interview_date, category, lat, lng "
+        "FROM oral_histories WHERE interview_date IS NOT NULL AND interview_date != '' "
+        "ORDER BY interview_date ASC"
+    ).fetchall()
+    conn.close()
+    return jsonify({"count": len(rows), "items": [dict(r) for r in rows]})
+
+
+@app.route("/api/stories/filter")
+def api_stories_filter():
+    """按分类筛选口述史"""
+    category = request.args.get("category", "").strip()
+    if not category:
+        return jsonify({"count": 0, "stories": []})
+    conn = get_db()
+    rows = conn.execute(
+        "SELECT * FROM oral_histories WHERE category=? ORDER BY interview_date DESC", (category,)
+    ).fetchall()
+    conn.close()
+    return jsonify({"category": category, "count": len(rows), "stories": [dict(r) for r in rows]})
+
+
 # ==================== 管理后台页面 ====================
 
 @app.route("/admin/login", methods=["GET", "POST"])
@@ -144,6 +197,7 @@ def admin_login():
             pw = request.form.get("password", "")
         if pw == ADMIN_PASSWORD:
             session["admin_logged_in"] = True
+            log_activity("登录", detail="管理员登录系统")
             if request.is_json:
                 return jsonify({"success": True})
             return redirect(url_for("admin_page"))
@@ -155,6 +209,7 @@ def admin_login():
 
 @app.route("/admin/logout")
 def admin_logout():
+    log_activity("登出", detail="管理员退出系统")
     session.pop("admin_logged_in", None)
     return redirect(url_for("admin_login"))
 
@@ -214,6 +269,7 @@ def admin_create_story():
     conn.commit()
     story_id = conn.execute("SELECT last_insert_rowid()").fetchone()[0]
     conn.close()
+    log_activity("新建", "口述史", story_id, f"新建口述史「{data['title']}」")
     return jsonify({"success": True, "id": story_id}), 201
 
 
@@ -241,6 +297,7 @@ def admin_update_story(story_id):
     )
     conn.commit()
     conn.close()
+    log_activity("编辑", "口述史", story_id, f"编辑口述史「{data.get('title', '')}」")
     return jsonify({"success": True})
 
 
@@ -248,10 +305,30 @@ def admin_update_story(story_id):
 @login_required
 def admin_delete_story(story_id):
     conn = get_db()
+    row = conn.execute("SELECT title FROM oral_histories WHERE id=?", (story_id,)).fetchone()
+    title = row["title"] if row else "未知"
     conn.execute("DELETE FROM oral_histories WHERE id=?", (story_id,))
     conn.commit()
     conn.close()
+    log_activity("删除", "口述史", story_id, f"删除口述史「{title}」")
     return jsonify({"success": True})
+
+
+@app.route("/admin/api/stories/batch-delete", methods=["POST"])
+@login_required
+def admin_batch_delete():
+    """批量删除口述史"""
+    data = request.json
+    ids = data.get("ids", [])
+    if not ids:
+        return jsonify({"error": "未选择条目"}), 400
+    conn = get_db()
+    placeholders = ",".join("?" * len(ids))
+    conn.execute(f"DELETE FROM oral_histories WHERE id IN ({placeholders})", ids)
+    conn.commit()
+    conn.close()
+    log_activity("批量删除", "口述史", None, f"批量删除 {len(ids)} 条口述史")
+    return jsonify({"success": True, "deleted": len(ids)})
 
 
 @app.route("/admin/api/upload/geojson", methods=["POST"])
@@ -279,6 +356,7 @@ def admin_upload_geojson():
         with open(GEOJSON_PATH, "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=2)
         count = len(data["features"])
+        log_activity("上传", "GeoJSON", None, f"上传新 GeoJSON 文件，共 {count} 个 feature")
         return jsonify({"success": True, "message": f"已更新 GeoJSON，共 {count} 个 feature"})
     except json.JSONDecodeError:
         return jsonify({"error": "JSON 解析失败"}), 400
@@ -315,7 +393,9 @@ def admin_upload_xlsx():
         df[available].to_sql("oral_histories", conn, if_exists="append", index=False)
         conn.commit()
         conn.close()
-        return jsonify({"success": True, "message": f"已导入 {len(df)} 条记录（模式: {'替换' if mode == 'replace' else '追加'}）"})
+        mode_text = '替换' if mode == 'replace' else '追加'
+        log_activity("导入", "XLSX", None, f"导入 {len(df)} 条记录（模式: {mode_text}）")
+        return jsonify({"success": True, "message": f"已导入 {len(df)} 条记录（模式: {mode_text}）"})
     except Exception as e:
         return jsonify({"error": f"导入失败: {str(e)}"}), 400
 
@@ -329,6 +409,43 @@ def admin_export():
     return jsonify({"count": len(rows), "stories": [dict(r) for r in rows]})
 
 
+@app.route("/admin/api/export/download")
+@login_required
+def admin_export_download():
+    """导出为可下载的 JSON 文件"""
+    conn = get_db()
+    rows = conn.execute("SELECT * FROM oral_histories ORDER BY id").fetchall()
+    conn.close()
+    data = {"exported_at": datetime.now().isoformat(), "count": len(rows), "stories": [dict(r) for r in rows]}
+    content = json.dumps(data, ensure_ascii=False, indent=2)
+    log_activity("导出", "JSON", None, f"导出 {len(rows)} 条口述史数据")
+    return Response(
+        content,
+        mimetype="application/json",
+        headers={"Content-Disposition": f"attachment; filename=oral_histories_{datetime.now().strftime('%Y%m%d')}.json"}
+    )
+
+
+@app.route("/admin/api/logs")
+@login_required
+def admin_logs():
+    """获取操作日志"""
+    page = int(request.args.get("page", 1))
+    per_page = int(request.args.get("per_page", 30))
+    conn = get_db()
+    total = conn.execute("SELECT COUNT(*) FROM activity_log").fetchone()[0]
+    rows = conn.execute(
+        "SELECT * FROM activity_log ORDER BY created_at DESC LIMIT ? OFFSET ?",
+        (per_page, (page - 1) * per_page)
+    ).fetchall()
+    conn.close()
+    return jsonify({
+        "total": total, "page": page, "per_page": per_page,
+        "total_pages": (total + per_page - 1) // per_page,
+        "logs": [dict(r) for r in rows]
+    })
+
+
 @app.route("/admin/api/map_ids")
 @login_required
 def admin_map_ids():
@@ -337,6 +454,28 @@ def admin_map_ids():
         geojson = json.load(f)
     ids = [{"id": f["properties"]["id"], "name": f["properties"]["name"]} for f in geojson["features"]]
     return jsonify({"map_ids": ids})
+
+
+@app.route("/admin/api/features_overview")
+@login_required
+def admin_features_overview():
+    """地图要素概览：每个要素关联的口述史数量"""
+    with open(GEOJSON_PATH, "r", encoding="utf-8") as f:
+        geojson = json.load(f)
+    conn = get_db()
+    counts = {}
+    for row in conn.execute("SELECT map_id, COUNT(*) c FROM oral_histories GROUP BY map_id").fetchall():
+        counts[row[0]] = row[1]
+    conn.close()
+    result = []
+    for f in geojson["features"]:
+        p = f["properties"]
+        result.append({
+            "id": p["id"], "name": p["name"],
+            "type": p.get("type", ""),
+            "story_count": counts.get(p["id"], 0)
+        })
+    return jsonify({"features": result})
 
 
 # ==================== 静态文件 ====================
