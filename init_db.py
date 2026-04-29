@@ -7,19 +7,26 @@ DB_PATH.parent.mkdir(exist_ok=True)
 
 conn = sqlite3.connect(DB_PATH)
 
+conn.execute("DROP TABLE IF EXISTS oral_histories")
 conn.execute("""
     CREATE TABLE IF NOT EXISTS oral_histories (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
         map_id TEXT NOT NULL,
         title TEXT NOT NULL,
-        interviewee TEXT,
-        interviewer TEXT,
-        interview_date TEXT,
-        content TEXT,
+        province TEXT,
+        city TEXT,
+        county TEXT,
+        protection_level TEXT,
+        category TEXT,
         lat REAL,
         lng REAL,
         media_url TEXT,
-        category TEXT,
+        construction_year TEXT,
+        historical_bg TEXT,
+        related_events TEXT,
+        related_people TEXT,
+        damage_degree TEXT,
+        repair_records TEXT,
         created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
     )
 """)

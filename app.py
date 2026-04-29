@@ -18,6 +18,27 @@ GEOJSON_PATH = BASE_DIR / "data" / "canal.geojson"
 UPLOAD_DIR = BASE_DIR / "uploads"
 UPLOAD_DIR.mkdir(exist_ok=True)
 
+# ==================== GeoJSON 内存缓存 ====================
+_geojson_cache = None
+_feature_name_map = {}  # id -> name 快速查找
+
+
+def _load_geojson_cache():
+    """加载 GeoJSON 到内存，避免每次请求都读磁盘"""
+    global _geojson_cache, _feature_name_map
+    with open(GEOJSON_PATH, "r", encoding="utf-8") as f:
+        _geojson_cache = json.load(f)
+    _feature_name_map = {
+        feat["properties"]["id"]: feat["properties"]["name"]
+        for feat in _geojson_cache["features"]
+    }
+
+
+def _get_cached_geojson():
+    if _geojson_cache is None:
+        _load_geojson_cache()
+    return _geojson_cache
+
 app = Flask(__name__)
 app.secret_key = "canal_heritage_2026_secret_key"
 ADMIN_PASSWORD = "admin123"  # 可修改
@@ -40,14 +61,20 @@ def init_db_if_needed():
             id INTEGER PRIMARY KEY AUTOINCREMENT,
             map_id TEXT NOT NULL,
             title TEXT NOT NULL,
-            interviewee TEXT,
-            interviewer TEXT,
-            interview_date TEXT,
-            content TEXT,
+            province TEXT,
+            city TEXT,
+            county TEXT,
+            protection_level TEXT,
+            category TEXT,
             lat REAL,
             lng REAL,
             media_url TEXT,
-            category TEXT,
+            construction_year TEXT,
+            historical_bg TEXT,
+            related_events TEXT,
+            related_people TEXT,
+            damage_degree TEXT,
+            repair_records TEXT,
             created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
         )
     """)
@@ -63,6 +90,19 @@ def init_db_if_needed():
         )
     """)
     conn.execute("CREATE INDEX IF NOT EXISTS idx_log_time ON activity_log(created_at)")
+    # 口述史专用表
+    conn.execute("""
+        CREATE TABLE IF NOT EXISTS oral_narratives (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            map_id TEXT NOT NULL,
+            site_name TEXT NOT NULL,
+            title TEXT NOT NULL,
+            content TEXT,
+            images TEXT,
+            created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+        )
+    """)
+    conn.execute("CREATE INDEX IF NOT EXISTS idx_oral_map_id ON oral_narratives(map_id)")
     conn.commit()
     conn.close()
 
@@ -105,8 +145,7 @@ def index():
 
 @app.route("/api/geojson")
 def api_geojson():
-    with open(GEOJSON_PATH, "r", encoding="utf-8") as f:
-        return jsonify(json.load(f))
+    return jsonify(_get_cached_geojson())
 
 
 @app.route("/api/stories/<map_id>")
@@ -114,21 +153,63 @@ def api_stories(map_id):
     feature_name = _get_feature_name(map_id)
     conn = get_db()
     rows = conn.execute(
-        "SELECT * FROM oral_histories WHERE map_id=? ORDER BY interview_date DESC", (map_id,)
+        "SELECT * FROM oral_histories WHERE map_id=? ORDER BY id DESC", (map_id,)
     ).fetchall()
     conn.close()
     stories = [dict(r) for r in rows]
     return jsonify({"map_id": map_id, "feature_name": feature_name, "count": len(stories), "stories": stories})
 
 
+@app.route("/api/oral/<map_id>")
+def api_oral(map_id):
+    """获取指定遗产点的口述史"""
+    conn = get_db()
+    rows = conn.execute(
+        "SELECT * FROM oral_narratives WHERE map_id=? ORDER BY id", (map_id,)
+    ).fetchall()
+    conn.close()
+    result = []
+    for r in rows:
+        d = dict(r)
+        # images 字段是 JSON 字符串，解析为列表
+        try:
+            d["images"] = json.loads(d["images"]) if d.get("images") else []
+        except (json.JSONDecodeError, TypeError):
+            d["images"] = []
+        result.append(d)
+    return jsonify({"map_id": map_id, "count": len(result), "narratives": result})
+
+
 @app.route("/api/features")
 def api_features():
-    with open(GEOJSON_PATH, "r", encoding="utf-8") as f:
-        geojson = json.load(f)
+    geojson = _get_cached_geojson()
     features = [{"id": f["properties"]["id"], "name": f["properties"]["name"],
                  "type": f["properties"].get("type", ""), "description": f["properties"].get("description", "")}
                 for f in geojson["features"]]
     return jsonify({"features": features})
+
+
+@app.route("/api/init")
+def api_init():
+    """前端初始化聚合接口：一次性返回 geojson + stats，减少请求数"""
+    geojson = _get_cached_geojson()
+    conn = get_db()
+    total = conn.execute("SELECT COUNT(*) FROM oral_histories").fetchone()[0]
+    oral_count = conn.execute("SELECT COUNT(*) FROM oral_narratives").fetchone()[0]
+    by_cat = conn.execute("SELECT category, COUNT(*) c FROM oral_histories GROUP BY category ORDER BY c DESC").fetchall()
+    by_loc = conn.execute("SELECT map_id, COUNT(*) c FROM oral_histories GROUP BY map_id ORDER BY c DESC").fetchall()
+    oral_ids = [r[0] for r in conn.execute("SELECT DISTINCT map_id FROM oral_narratives").fetchall()]
+    conn.close()
+    return jsonify({
+        "geojson": geojson,
+        "stats": {
+            "total_stories": total,
+            "oral_count": oral_count,
+            "oral_map_ids": oral_ids,
+            "by_category": [{"category": r[0], "count": r[1]} for r in by_cat],
+            "by_location": [{"map_id": r[0], "count": r[1]} for r in by_loc]
+        }
+    })
 
 
 @app.route("/api/stats")
@@ -152,8 +233,8 @@ def api_search():
         return jsonify({"query": q, "count": 0, "results": []})
     conn = get_db()
     rows = conn.execute(
-        "SELECT * FROM oral_histories WHERE title LIKE ? OR content LIKE ? OR interviewee LIKE ? OR category LIKE ? ORDER BY interview_date DESC LIMIT 50",
-        (f"%{q}%", f"%{q}%", f"%{q}%", f"%{q}%")
+        "SELECT * FROM oral_histories WHERE title LIKE ? OR historical_bg LIKE ? OR related_events LIKE ? OR related_people LIKE ? OR category LIKE ? ORDER BY id DESC LIMIT 50",
+        (f"%{q}%", f"%{q}%", f"%{q}%", f"%{q}%", f"%{q}%")
     ).fetchall()
     conn.close()
     return jsonify({"query": q, "count": len(rows), "results": [dict(r) for r in rows]})
@@ -164,9 +245,9 @@ def api_timeline():
     """时间线数据：按采访日期排序的所有口述史"""
     conn = get_db()
     rows = conn.execute(
-        "SELECT id, map_id, title, interviewee, interview_date, category, lat, lng "
-        "FROM oral_histories WHERE interview_date IS NOT NULL AND interview_date != '' "
-        "ORDER BY interview_date ASC"
+        "SELECT id, map_id, title, construction_year, category, lat, lng "
+        "FROM oral_histories WHERE construction_year IS NOT NULL AND construction_year != '' "
+        "ORDER BY construction_year ASC"
     ).fetchall()
     conn.close()
     return jsonify({"count": len(rows), "items": [dict(r) for r in rows]})
@@ -180,7 +261,7 @@ def api_stories_filter():
         return jsonify({"count": 0, "stories": []})
     conn = get_db()
     rows = conn.execute(
-        "SELECT * FROM oral_histories WHERE category=? ORDER BY interview_date DESC", (category,)
+        "SELECT * FROM oral_histories WHERE category=? ORDER BY id DESC", (category,)
     ).fetchall()
     conn.close()
     return jsonify({"category": category, "count": len(rows), "stories": [dict(r) for r in rows]})
@@ -230,7 +311,7 @@ def admin_list_stories():
     q = request.args.get("q", "").strip()
     conn = get_db()
     if q:
-        where = "WHERE title LIKE ? OR content LIKE ? OR interviewee LIKE ? OR map_id LIKE ?"
+        where = "WHERE title LIKE ? OR historical_bg LIKE ? OR related_people LIKE ? OR map_id LIKE ?"
         params = (f"%{q}%", f"%{q}%", f"%{q}%", f"%{q}%")
         total = conn.execute(f"SELECT COUNT(*) FROM oral_histories {where}", params).fetchone()[0]
         rows = conn.execute(
@@ -261,10 +342,11 @@ def admin_create_story():
             return jsonify({"error": f"缺少必填字段: {field}"}), 400
     conn = get_db()
     conn.execute(
-        "INSERT INTO oral_histories (map_id,title,interviewee,interviewer,interview_date,content,lat,lng,media_url,category) VALUES (?,?,?,?,?,?,?,?,?,?)",
-        (data["map_id"], data["title"], data.get("interviewee", ""), data.get("interviewer", ""),
-         data.get("interview_date", ""), data.get("content", ""),
-         data.get("lat"), data.get("lng"), data.get("media_url", ""), data.get("category", ""))
+        "INSERT INTO oral_histories (map_id,title,province,city,county,protection_level,category,lat,lng,media_url,construction_year,historical_bg,related_events,related_people,damage_degree,repair_records) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+        (data["map_id"], data["title"], data.get("province", ""), data.get("city", ""), data.get("county", ""), data.get("protection_level", ""),
+         data.get("category", ""), data.get("lat"), data.get("lng"), data.get("media_url", ""),
+         data.get("construction_year", ""), data.get("historical_bg", ""), data.get("related_events", ""),
+         data.get("related_people", ""), data.get("damage_degree", ""), data.get("repair_records", ""))
     )
     conn.commit()
     story_id = conn.execute("SELECT last_insert_rowid()").fetchone()[0]
@@ -290,10 +372,11 @@ def admin_update_story(story_id):
     data = request.json
     conn = get_db()
     conn.execute(
-        "UPDATE oral_histories SET map_id=?,title=?,interviewee=?,interviewer=?,interview_date=?,content=?,lat=?,lng=?,media_url=?,category=? WHERE id=?",
-        (data.get("map_id"), data.get("title"), data.get("interviewee", ""), data.get("interviewer", ""),
-         data.get("interview_date", ""), data.get("content", ""),
-         data.get("lat"), data.get("lng"), data.get("media_url", ""), data.get("category", ""), story_id)
+        "UPDATE oral_histories SET map_id=?,title=?,province=?,city=?,county=?,protection_level=?,category=?,lat=?,lng=?,media_url=?,construction_year=?,historical_bg=?,related_events=?,related_people=?,damage_degree=?,repair_records=? WHERE id=?",
+        (data.get("map_id"), data.get("title"), data.get("province", ""), data.get("city", ""), data.get("county", ""), data.get("protection_level", ""),
+         data.get("category", ""), data.get("lat"), data.get("lng"), data.get("media_url", ""),
+         data.get("construction_year", ""), data.get("historical_bg", ""), data.get("related_events", ""),
+         data.get("related_people", ""), data.get("damage_degree", ""), data.get("repair_records", ""), story_id)
     )
     conn.commit()
     conn.close()
@@ -355,6 +438,7 @@ def admin_upload_geojson():
             GEOJSON_PATH.rename(backup)
         with open(GEOJSON_PATH, "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=2)
+        _load_geojson_cache()  # 刷新缓存
         count = len(data["features"])
         log_activity("上传", "GeoJSON", None, f"上传新 GeoJSON 文件，共 {count} 个 feature")
         return jsonify({"success": True, "message": f"已更新 GeoJSON，共 {count} 个 feature"})
@@ -380,7 +464,7 @@ def admin_upload_xlsx():
         df["title"] = df["title"].astype(str).str.strip()
         df = df[df["map_id"].str.len() > 0]
         df = df[df["title"].str.len() > 0]
-        for col in ["media_url", "category", "interviewee", "interviewer", "content", "interview_date"]:
+        for col in ["province", "city", "county", "protection_level", "category", "media_url", "construction_year", "historical_bg", "related_events", "related_people", "damage_degree", "repair_records", "lat", "lng"]:
             if col in df.columns:
                 df[col] = df[col].fillna("").astype(str).str.strip()
             else:
@@ -388,7 +472,10 @@ def admin_upload_xlsx():
         conn = get_db()
         if mode == "replace":
             conn.execute("DELETE FROM oral_histories")
-        cols = ["map_id", "title", "interviewee", "interviewer", "interview_date", "content", "lat", "lng", "media_url", "category"]
+        cols = ["map_id", "title", "province", "city", "county", "protection_level",
+                "category", "lat", "lng", "media_url", "construction_year",
+                "historical_bg", "related_events", "related_people",
+                "damage_degree", "repair_records"]
         available = [c for c in cols if c in df.columns]
         df[available].to_sql("oral_histories", conn, if_exists="append", index=False)
         conn.commit()
@@ -450,8 +537,7 @@ def admin_logs():
 @login_required
 def admin_map_ids():
     """获取 GeoJSON 中所有可用的 map_id"""
-    with open(GEOJSON_PATH, "r", encoding="utf-8") as f:
-        geojson = json.load(f)
+    geojson = _get_cached_geojson()
     ids = [{"id": f["properties"]["id"], "name": f["properties"]["name"]} for f in geojson["features"]]
     return jsonify({"map_ids": ids})
 
@@ -460,8 +546,7 @@ def admin_map_ids():
 @login_required
 def admin_features_overview():
     """地图要素概览：每个要素关联的口述史数量"""
-    with open(GEOJSON_PATH, "r", encoding="utf-8") as f:
-        geojson = json.load(f)
+    geojson = _get_cached_geojson()
     conn = get_db()
     counts = {}
     for row in conn.execute("SELECT map_id, COUNT(*) c FROM oral_histories GROUP BY map_id").fetchall():
@@ -493,19 +578,14 @@ def serve_uploads(filename):
 # ==================== 辅助函数 ====================
 
 def _get_feature_name(map_id):
-    try:
-        with open(GEOJSON_PATH, "r", encoding="utf-8") as f:
-            geojson = json.load(f)
-        for feat in geojson["features"]:
-            if feat["properties"]["id"] == map_id:
-                return feat["properties"]["name"]
-    except Exception:
-        pass
-    return map_id
+    if _geojson_cache is None:
+        _load_geojson_cache()
+    return _feature_name_map.get(map_id, map_id)
 
 
 # ==================== 启动 ====================
 
 if __name__ == "__main__":
     init_db_if_needed()
+    _load_geojson_cache()  # 启动时预加载 GeoJSON 到内存
     app.run(debug=True, host="127.0.0.1", port=5000)

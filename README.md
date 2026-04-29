@@ -1,106 +1,87 @@
 # 🏛️ 大运河数字人文专题网站 (Grand Canal Digital Humanities)
 
 ## 1. 项目简介
-本项目是一个专注于**江苏大运河文化遗产保护与口述史数字化呈现**的 Web GIS 交互系统。通过地理信息系统（GIS）将江苏段运河的河段矢量数据与实地采集的口述史资料（文字、音视频）进行 1:N 关联，实现“以图索史、以史观地”的数字人文研究与展示范式。
+本项目是一个专注于**江苏大运河文化遗产保护与口述史数字化呈现**的 Web GIS 交互系统。通过地理信息系统（GIS）将江苏段运河的真实航道数据、遗产点矢量数据与实地采集的口述史资料进行关联，实现"以图索史、以史观地"的展示范式。
 
-### 核心特性 (v3 水墨运河版)
-- **水墨视觉风格**: 摒弃传统科技蓝，采用“水墨青+琉璃金”的国风配色体系，打造沉浸式开屏引导与浮动抽屉交互。
-- **交互式地图**: 基于 Leaflet.js 和高德中文底图，支持运河河段高亮点击与特色“印章”遗产点交互。
-- **时间轴与分类**: 新增线性时间轴视图浏览口述史，支持按民俗、水利等分类联动过滤地图要素。
-- **全栈架构**: 后端采用 Flask，数据库使用轻量级 SQLite。
-- **管理后台 (Admin)**: 完整的 CRUD 功能，新增**永久操作日志追踪**、**批量选择/删除**与**地图要素概览统计**。
-- **多媒体支持**: 详情页内嵌音视频播放器，支持口述史影音资料的实时播放。
-- **数据管线**: 支持 GeoJSON 文件的在线替换、XLSX 批量数据的追加或覆盖导入，以及**一键导出全部数据为 JSON**功能。
-
----
-
-## 2. 技术架构
-| 层级 | 技术选型 |
-|------|------|
-| **前端** | HTML5, CSS3 (Vanilla), JavaScript, Leaflet.js |
-| **后端** | Python 3.10, Flask 3.1.3 |
-| **数据库** | SQLite 3 |
-| **数据处理** | Pandas, Openpyxl (用于 XLSX 导入) |
-| **底图服务** | 高德地图 (AMap) 中文瓦片服务 |
+### 核心特性 (v4.0 优化重构版)
+- **深蓝视觉风格**: 采用"深邃星空蓝 + 琉璃金"的高端配色，大屏仪表盘布局，适配专业人文科研展示。
+- **高精度真实航线**: 集成真实 SHP 测绘数据转换而来的京杭大运河江苏段航道图，并以**运河蓝**高亮标记。
+- **自动化数据管线**: 内置从原始 JSON 到 GeoJSON、XLSX 以及 SQLite 数据库的全自动处理流程。
+- **交互式 GIS**: 基于 Leaflet.js，支持分类过滤、全局搜索、侧边详情面板与地图要素联动。
+- **管理后台**: 具备完善的数据导入、导出、批量管理与操作日志追踪功能。
+- **性能优化**: GeoJSON 内存缓存、合并初始化 API、前端单次请求加载。
+- **体验增强**: 加载动画、搜索面板、ESC 快捷键、响应式移动端适配。
 
 ---
 
-## 3. 目录结构
+## 2. 技术架构与依赖
+- **前端**: HTML5, CSS3, JS (Vanilla), Leaflet.js
+- **后端**: Python 3.10+, Flask 3.1.3, SQLite 3
+- **核心库**: 
+  - `pandas`, `openpyxl`: 处理口述史 XLSX 数据。
+  - `pyshp`: 用于将专业 SHP 矢量数据转换为 Web GeoJSON。
+- **地图源**: 高德地图 (AMap) 中文彩色底图 + 自定义 CSS 艺术滤镜（四色图风格）。
+
+---
+
+## 3. 目录结构与关键文件
 ```text
 d:\PythonCharm\gis\
-├── app.py                  # Flask 主应用 (包含 API 与管理后台逻辑)
-├── init_db.py              # 数据库初始化脚本
-├── import_data.py          # XLSX 数据导入工具
-├── validate_data.py        # 数据一致性校验脚本
-├── generate_sample_data.py # 样本口述史数据生成器
-├── requirements.txt        # Python 依赖清单
-├── README.md               # 项目说明文档
-├── data/
-│   ├── canal.geojson       # 运河地理矢量数据 (8河段 + 6遗产点)
-│   ├── canal.db            # SQLite 数据库文件
-│   └── oral_histories.xlsx # 原始口述史样本文件
+├── app.py                  # Flask 主应用 (含 API、GeoJSON 缓存、管理后台)
+├── process_new_data.py     # 数据预处理脚本：将原始 JSON 拆分为 GeoJSON 和 XLSX
+├── convert_shp.py          # SHP 转换脚本：将 canal/ 目录下的 SHP 转换为 real_canal.geojson
+├── init_db.py              # 数据库初始化 (创建表结构)
+├── import_data.py          # 数据同步：将 XLSX 内容导入 SQLite
+├── requirements.txt        # Python 依赖
+├── canal/                  # 存放原始 SHP 测绘数据 (京杭大运河2024.shp 等)
+├── data/                   # 系统核心数据区
+│   ├── new_jiangsu.json    # 甲方提供的原始总数据 (500+遗址)
+│   ├── real_canal.geojson  # 转换后的真实航道线数据 (蓝色)
+│   ├── canal.geojson       # 自动生成的遗产点数据 (散点)
+│   └── canal.db            # 系统运行数据库
+├── templates/
+│   ├── index.html          # 前台 GIS 页面
+│   └── admin.html          # 管理后台页面
 ├── static/
 │   ├── css/
-│   │   ├── style.css       # 前台 UI 样式
-│   │   └── admin.css       # 后台管理系统样式
-│   └── js/
-│       ├── app.js          # 前台 GIS 交互逻辑
-│       └── admin.js        # 后台管理业务逻辑
-└── templates/
-    ├── index.html          # 前台主页模板
-    └── admin.html          # 后台管理页面模板
+│   │   ├── style.css       # 前台深蓝主题样式
+│   │   └── admin.css       # 后台管理样式
+│   ├── js/
+│   │   ├── app.js          # 前台 GIS 逻辑
+│   │   └── admin.js        # 后台管理逻辑
+│   └── images/
+│       └── canal_bg.png    # 开屏背景图
+└── uploads/                # 用户上传文件目录
 ```
 
 ---
 
-## 4. 环境配置与启动
+## 4. 维护者/接手 Agent 指导手册 (重要)
 
-### 第一步：创建 Conda 环境
-本电脑使用 Conda 管理环境。请在终端执行：
-```powershell
-conda create -n gis_web python=3.10 -y
-conda activate gis_web
-pip install flask pandas openpyxl
-```
+### 🚀 环境准备
+1. **环境激活**: 必须使用 `conda activate gis_web`。
+2. **编码处理**: Windows 环境下运行脚本请务必添加 `$env:PYTHONIOENCODING='utf-8'` 前缀。
 
-### 第二步：数据初始化 (可选)
-如果您需要重新生成演示数据，请依次运行：
-```powershell
-$env:PYTHONIOENCODING='utf-8'
-python generate_sample_data.py  # 生成样本 Excel
-python init_db.py               # 初始化数据库表结构
-python import_data.py           # 导入样本数据到数据库
-python validate_data.py         # 校验 GIS 与数据库 ID 匹配度
-```
+### 🔄 数据更新流程 (三部曲)
+如果您修改了 `data/new_jiangsu.json`（例如删除了某个遗址点），请按顺序执行：
+1. `python process_new_data.py` (更新 GeoJSON 和 XLSX)
+2. `python init_db.py` (清空数据库旧表)
+3. `python import_data.py` (重新同步数据)
 
-### 第三步：启动网站
-```powershell
-$env:PYTHONIOENCODING='utf-8'
-python app.py
-```
-启动后访问：
-- **前台**: `http://127.0.0.1:5000`
-- **后台**: `http://127.0.0.1:5000/admin` (默认密码: `admin123`)
+### 🗺️ 航道更新
+若要更新地图上的蓝色航线，请将新的 SHP 文件放入 `canal/` 目录，检查 `convert_shp.py` 中的编码（通常为 UTF-8），然后运行该脚本。
+
+### ⚠️ 注意事项
+- **前端 JS**: `renderMapFeatures` 函数已被声明为 `async`。后续修改时，若涉及 `fetch` 加载新图层，请务必保持异步逻辑。
+- **GeoJSON 缓存**: 后端使用内存缓存加速 GeoJSON 读取。上传新 GeoJSON 时会自动刷新缓存。
+- **浏览器缓存**: 修改 CSS 或 JS 后，请务必提醒用户使用 **`Ctrl + F5`** 强制刷新。
+- **背景图片**: 主页背景图位于 `/static/images/canal_bg.png`，在 `style.css` 中引用。
 
 ---
 
-## 5. 数据规范
-### 地理数据 (GeoJSON)
-- 格式：WGS 84 坐标系。
-- 必须包含属性：`id` (唯一标识), `name` (展示名称)。
-- 存放位置：`data/canal.geojson` (可通过后台上传更新)。
-
-### 内容数据 (口述史)
-- 关联逻辑：通过 `map_id` 关联 GeoJSON 中的 `id`。
-- XLSX 字段：`map_id`, `title`, `interviewee`, `interviewer`, `interview_date`, `content`, `lat`, `lng`, `media_url`, `category`。
-
----
-
-## 6. 后续扩展方向
-1. **音视频托管**: 当前 `media_url` 支持外部链接，后续可接入本地 OSS 存储。
-2. **搜索增强**: 引入全文检索引擎（如 Whoosh）提升海量口述史文本的搜索效率。
-3. **响应式优化**: 进一步优化移动端在地图操作上的用户体验。
-4. **多用户权限**: 增加多级管理员账号管理功能。
+## 5. 后续待办
+1. **多媒体优化**: 进一步完善详情页对音视频文件的兼容性与加载速度。
+2. **搜索增强**: 可扩展至全文搜索（历史背景、相关事件等字段）。
 
 ---
 **© 2026 江苏大运河数字人文研究团队**

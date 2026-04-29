@@ -85,9 +85,9 @@ async function loadStories(page = 1, q = '') {
                     <td><input type="checkbox" class="cb-story" value="${s.id}" ${state.selectedIds.has(String(s.id)) ? 'checked' : ''}></td>
                     <td>${s.id}</td>
                     <td style="color:var(--gold);max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="${esc(s.title)}">${esc(s.title)}</td>
-                    <td>${esc(s.interviewee || '-')}</td>
+                    <td>${esc(s.city || '-')}</td>
                     <td>${esc(s.category)}</td>
-                    <td><code style="color:var(--canal-cyan-light)">${esc(s.map_id)}</code></td>
+                    <td>${esc(s.protection_level || '-')}</td>
                     <td class="td-actions">
                         <button class="btn btn-ghost" style="padding:4px 8px" onclick="editStory(${s.id})">编辑</button>
                         <button class="btn btn-danger" style="padding:4px 8px" onclick="deleteStory(${s.id}, '${esc(s.title)}')">删除</button>
@@ -252,10 +252,17 @@ function setupEventListeners() {
         const body = {
             map_id: document.getElementById('form-map-id').value,
             title: document.getElementById('form-title').value,
-            interviewee: document.getElementById('form-interviewee').value,
-            interview_date: document.getElementById('form-date').value,
+            province: document.getElementById('form-province').value,
+            city: document.getElementById('form-city').value,
+            county: document.getElementById('form-county').value,
+            protection_level: document.getElementById('form-protection_level').value,
+            construction_year: document.getElementById('form-construction_year').value,
+            historical_bg: document.getElementById('form-historical_bg').value,
+            related_events: document.getElementById('form-related_events').value,
+            related_people: document.getElementById('form-related_people').value,
+            damage_degree: document.getElementById('form-damage_degree').value,
+            repair_records: document.getElementById('form-repair_records').value,
             media_url: document.getElementById('form-media').value,
-            content: document.getElementById('form-content').value,
             category: document.getElementById('form-category').value
         };
         try {
@@ -285,11 +292,18 @@ function openModal(story = null) {
     document.getElementById('form-id').value = story ? story.id : '';
     document.getElementById('form-map-id').value = story ? story.map_id : (state.mapIds[0]?.id || '');
     document.getElementById('form-title').value = story ? story.title : '';
-    document.getElementById('form-interviewee').value = story ? (story.interviewee || '') : '';
-    document.getElementById('form-date').value = story ? (story.interview_date || '') : '';
+    document.getElementById('form-province').value = story ? (story.province || '') : '';
+    document.getElementById('form-city').value = story ? (story.city || '') : '';
+    document.getElementById('form-county').value = story ? (story.county || '') : '';
+    document.getElementById('form-protection_level').value = story ? (story.protection_level || '') : '';
+    document.getElementById('form-construction_year').value = story ? (story.construction_year || '') : '';
+    document.getElementById('form-historical_bg').value = story ? (story.historical_bg || '') : '';
+    document.getElementById('form-related_events').value = story ? (story.related_events || '') : '';
+    document.getElementById('form-related_people').value = story ? (story.related_people || '') : '';
+    document.getElementById('form-damage_degree').value = story ? (story.damage_degree || '') : '';
+    document.getElementById('form-repair_records').value = story ? (story.repair_records || '') : '';
     document.getElementById('form-media').value = story ? (story.media_url || '') : '';
-    document.getElementById('form-content').value = story ? (story.content || '') : '';
-    document.getElementById('form-category').value = story ? (story.category || '航运记忆') : '航运记忆';
+    document.getElementById('form-category').value = story ? (story.category || '运河水利遗存') : '运河水利遗存';
 }
 
 function closeModal() { document.getElementById('story-modal').classList.add('hidden'); }

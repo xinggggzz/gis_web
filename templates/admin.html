@@ -72,7 +72,7 @@
                     <table>
                         <thead><tr>
                             <th style="width:40px"><input type="checkbox" id="cb-all"></th>
-                            <th>ID</th><th>标题</th><th>受访者</th><th>分类</th><th>地点</th><th>操作</th>
+                            <th>ID</th><th>标题</th><th>市区</th><th>分类</th><th>级别</th><th>操作</th>
                         </tr></thead>
                         <tbody id="stories-tbody"></tbody>
                     </table>
@@ -154,15 +154,29 @@
                 <input type="hidden" id="form-id">
                 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
                     <div class="form-group"><label>地点 ID *</label><select id="form-map-id" class="form-control" required></select></div>
-                    <div class="form-group"><label>分类</label><select id="form-category" class="form-control"><option value="航运记忆">航运记忆</option><option value="非遗技艺">非遗技艺</option><option value="民俗生活">民俗生活</option><option value="水利工程">水利工程</option><option value="其他">其他</option></select></div>
+                    <div class="form-group"><label>分类</label><select id="form-category" class="form-control"><option value="运河水利遗存">运河水利遗存</option><option value="运河相关遗产">运河相关遗产</option><option value="运河附属遗存">运河附属遗存</option><option value="古墓葬">古墓葬</option><option value="古建筑">古建筑</option><option value="其他">其他</option></select></div>
                 </div>
                 <div class="form-group"><label>标题 *</label><input type="text" id="form-title" class="form-control" required></div>
+                
+                <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px">
+                    <div class="form-group"><label>省份</label><input type="text" id="form-province" class="form-control"></div>
+                    <div class="form-group"><label>市区</label><input type="text" id="form-city" class="form-control"></div>
+                    <div class="form-group"><label>区县</label><input type="text" id="form-county" class="form-control"></div>
+                </div>
                 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
-                    <div class="form-group"><label>受访者</label><input type="text" id="form-interviewee" class="form-control"></div>
-                    <div class="form-group"><label>采访日期</label><input type="text" id="form-date" class="form-control" placeholder="YYYY-MM-DD"></div>
+                    <div class="form-group"><label>保护级别</label><input type="text" id="form-protection_level" class="form-control"></div>
+                    <div class="form-group"><label>建造年代</label><input type="text" id="form-construction_year" class="form-control"></div>
+                </div>
+                <div class="form-group"><label>历史背景</label><textarea id="form-historical_bg" class="form-control" rows="3"></textarea></div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+                    <div class="form-group"><label>相关事件</label><textarea id="form-related_events" class="form-control" rows="2"></textarea></div>
+                    <div class="form-group"><label>相关人物</label><textarea id="form-related_people" class="form-control" rows="2"></textarea></div>
+                </div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+                    <div class="form-group"><label>损坏程度</label><input type="text" id="form-damage_degree" class="form-control"></div>
+                    <div class="form-group"><label>修缮记录</label><input type="text" id="form-repair_records" class="form-control"></div>
                 </div>
                 <div class="form-group"><label>媒体链接 (音视频URL)</label><input type="text" id="form-media" class="form-control"></div>
-                <div class="form-group"><label>正文内容</label><textarea id="form-content" class="form-control" rows="8"></textarea></div>
             </div>
             <div class="modal-footer">
                 <button type="button" class="btn btn-ghost" id="btn-cancel">取消</button>

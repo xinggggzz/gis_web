@@ -1,25 +1,46 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>江苏大运河文化遗产 · 口述史数字档案</title>
+    <meta name="description" content="江苏大运河文化遗产口述史数字档案系统，集成高精度航道GIS数据与遗产点位信息">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans
+    
+    +SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
     <link rel="stylesheet" href="/static/css/style.css">
 </head>
+
 <body>
+    <!-- 全局加载遮罩 -->
+    <div id="loading-overlay">
+        <div class="loading-spinner"></div>
+        <div class="loading-text">数据加载中...</div>
+    </div>
+
     <!-- 开屏引导区 -->
     <div id="hero-section">
         <div class="hero-content">
             <h1 class="hero-title">江苏大运河</h1>
-            <p class="hero-subtitle">口述史数字档案</p>
+            <p class="hero-subtitle">运河文化遗产数字档案</p>
             <div class="hero-stats">
-                <div class="hero-stat-item"><div class="hero-stat-num" id="hero-stat-stories">-</div><div class="hero-stat-label">口述史</div></div>
-                <div class="hero-stat-item"><div class="hero-stat-num" id="hero-stat-segments">-</div><div class="hero-stat-label">河段</div></div>
-                <div class="hero-stat-item"><div class="hero-stat-num" id="hero-stat-points">-</div><div class="hero-stat-label">遗产点</div></div>
+                <div class="hero-stat-item">
+                    <div class="hero-stat-num" id="hero-stat-stories">15</div>
+                    <div class="hero-stat-label">口述史</div>
+                </div>
+                <div class="hero-stat-item">
+                    <div class="hero-stat-num" id="hero-stat-segments">14</div>
+                    <div class="hero-stat-label">河段</div>
+                </div>
+                <div class="hero-stat-item">
+                    <div class="hero-stat-num" id="hero-stat-points">552</div>
+                    <div class="hero-stat-label">遗产点</div>
+                </div>
             </div>
             <button id="btn-enter">探索运河记忆</button>
         </div>
@@ -27,22 +48,32 @@
 
     <!-- 顶部导航 -->
     <header id="main-header">
-        <div class="logo">大运河数字人文</div>
+        <div class="logo">江苏大运河文化遗产</div>
+
+        <!-- 搜索框 -->
+        <div class="search-box">
+            <input type="text" id="search-input-top" placeholder="搜索遗产点..." autocomplete="off">
+            <div id="search-results-panel" class="search-results hidden"></div>
+        </div>
+
         <div class="header-actions">
-            <button class="icon-btn" id="btn-stats" title="数据统计">📊</button>
-            <button class="icon-btn" id="btn-timeline" title="时间轴">⏳</button>
-            <a href="/admin" class="icon-btn" title="管理后台">⚙️</a>
+            <!-- 分类筛选（嵌入导航栏） -->
+            <div class="category-filter-inline">
+                <label for="category-select" class="filter-label">类别</label>
+                <select id="category-select" class="modern-select">
+                    <option value="">全部</option>
+                </select>
+            </div>
+            <button class="icon-btn" id="btn-stats" title="数据统计">
+                <span class="icon-symbol">📊</span>
+                <span class="icon-text">数据统计</span>
+            </button>
+            <a href="/admin" class="icon-btn" title="管理后台">
+                <span class="icon-symbol">⚙️</span>
+                <span class="icon-text">管理后台</span>
+            </a>
         </div>
     </header>
-
-    <!-- 分类筛选标签栏 -->
-    <div class="filter-bar" id="filter-bar">
-        <button class="filter-btn active" data-cat="">全部</button>
-        <button class="filter-btn" data-cat="航运记忆">航运记忆</button>
-        <button class="filter-btn" data-cat="非遗技艺">非遗技艺</button>
-        <button class="filter-btn" data-cat="民俗生活">民俗生活</button>
-        <button class="filter-btn" data-cat="水利工程">水利工程</button>
-    </div>
 
     <!-- 地图与图例 -->
     <div id="map"></div>
@@ -55,7 +86,10 @@
     <div id="stats-overlay" class="hidden">
         <div class="stats-title"><span>数据概览</span><button id="close-stats" style="font-size:1.2rem;color:var(--text-muted)">×</button></div>
         <div id="stats-content">
-            <div class="stat-num-box"><div class="stat-num" id="stat-total">-</div><div class="stat-label">总计收录 (篇)</div></div>
+            <div class="stat-num-box">
+                <div class="stat-num" id="stat-total">-</div>
+                <div class="stat-label">总计收录 (篇)</div>
+            </div>
             <div class="donut-chart-container" id="stat-categories"></div>
         </div>
     </div>
@@ -63,8 +97,12 @@
     <!-- 时间轴视图 -->
     <div id="timeline-view" class="hidden">
         <button class="timeline-close" id="close-timeline">×</button>
-        <div class="timeline-header"><h2>百年流声 · 运河记忆</h2></div>
-        <div class="timeline-container" id="timeline-list"><div class="loading">加载中...</div></div>
+        <div class="timeline-header">
+            <h2>百年流声 · 运河记忆</h2>
+        </div>
+        <div class="timeline-container" id="timeline-list">
+            <div class="loading">加载中...</div>
+        </div>
     </div>
 
     <!-- 抽屉面板 -->
@@ -93,4 +131,5 @@
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="/static/js/app.js"></script>
 </body>
+
 </html>

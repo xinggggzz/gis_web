@@ -1,21 +1,9018 @@
 {
   "type": "FeatureCollection",
   "name": "江苏大运河文化遗产",
-  "crs": {"type":"name","properties":{"name":"urn:ogc:def:crs:EPSG::4326"}},
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
   "features": [
-    {"type":"Feature","properties":{"id":"segment_xuzhou","name":"徐州段（不牢河—中运河）","type":"segment","description":"京杭大运河徐州段，全长约181公里。","length_km":181},"geometry":{"type":"LineString","coordinates":[[116.98,34.42],[117.06,34.38],[117.13,34.34],[117.20,34.29],[117.26,34.26],[117.34,34.24],[117.42,34.20],[117.50,34.15],[117.60,34.10]]}},
-    {"type":"Feature","properties":{"id":"segment_suqian","name":"宿迁段（中运河）","type":"segment","description":"京杭大运河宿迁段，途经皂河镇、宿迁市区，全长约112公里。","length_km":112},"geometry":{"type":"LineString","coordinates":[[117.60,34.10],[117.72,34.04],[117.88,33.98],[118.00,33.95],[118.15,33.90],[118.28,33.84],[118.43,33.75]]}},
-    {"type":"Feature","properties":{"id":"segment_huaian","name":"淮安段（里运河）","type":"segment","description":"京杭大运河淮安段，途经清口枢纽、清江大闸等重要水利遗产。","length_km":68},"geometry":{"type":"LineString","coordinates":[[118.43,33.75],[118.57,33.69],[118.70,33.65],[118.85,33.62],[118.98,33.58],[119.08,33.53],[119.13,33.50]]}},
-    {"type":"Feature","properties":{"id":"segment_yangzhou","name":"扬州段（里运河—邗沟）","type":"segment","description":"大运河发祥地，公元前486年吴王夫差开凿邗沟，途经高邮、邵伯等古镇。","length_km":143},"geometry":{"type":"LineString","coordinates":[[119.13,33.50],[119.20,33.36],[119.26,33.20],[119.30,33.05],[119.33,32.90],[119.36,32.75],[119.39,32.60],[119.42,32.45],[119.43,32.40]]}},
-    {"type":"Feature","properties":{"id":"segment_zhenjiang","name":"镇江段（谏壁—丹阳）","type":"segment","description":"古称江南运河北端，连接长江与太湖水系。","length_km":42},"geometry":{"type":"LineString","coordinates":[[119.43,32.40],[119.48,32.30],[119.53,32.20],[119.60,32.10],[119.70,32.00],[119.75,31.95]]}},
-    {"type":"Feature","properties":{"id":"segment_changzhou","name":"常州段（常州运河）","type":"segment","description":"穿越常州城区，沿岸有篦箕巷、青果巷等历史文化街区。","length_km":46},"geometry":{"type":"LineString","coordinates":[[119.75,31.95],[119.85,31.88],[119.95,31.82],[120.02,31.78],[120.10,31.76],[120.15,31.75]]}},
-    {"type":"Feature","properties":{"id":"segment_wuxi","name":"无锡段（无锡运河）","type":"segment","description":"清名桥历史文化街区是大运河沿线最具代表性的历史街区之一。","length_km":40},"geometry":{"type":"LineString","coordinates":[[120.15,31.75],[120.22,31.69],[120.28,31.63],[120.33,31.58],[120.38,31.54],[120.40,31.52]]}},
-    {"type":"Feature","properties":{"id":"segment_suzhou","name":"苏州段（苏州运河）","type":"segment","description":"贯穿苏州古城，沿线有盘门、虎丘等著名景点。","length_km":82},"geometry":{"type":"LineString","coordinates":[[120.40,31.52],[120.46,31.46],[120.53,31.40],[120.58,31.34],[120.62,31.30],[120.65,31.25]]}},
-    {"type":"Feature","properties":{"id":"point_qingkou","name":"清口枢纽","type":"heritage_point","description":"黄河、淮河、运河三水交汇处，世界文化遗产点。","category":"世界遗产点"},"geometry":{"type":"Point","coordinates":[119.05,33.62]}},
-    {"type":"Feature","properties":{"id":"point_shaobo","name":"邵伯古镇","type":"heritage_point","description":"东晋谢安在此筑埭治水，保留邵伯船闸群等水利遗产。","category":"历史古镇"},"geometry":{"type":"Point","coordinates":[119.36,32.73]}},
-    {"type":"Feature","properties":{"id":"point_gaoyou","name":"高邮盂城驿","type":"heritage_point","description":"中国规模最大、保存最完好的古代驿站，始建于明洪武八年。","category":"古代驿站"},"geometry":{"type":"Point","coordinates":[119.44,32.78]}},
-    {"type":"Feature","properties":{"id":"point_huaian_lock","name":"淮安清江大闸","type":"heritage_point","description":"始建于明永乐十三年，大运河上重要的水利调节设施。","category":"水利工程"},"geometry":{"type":"Point","coordinates":[119.01,33.58]}},
-    {"type":"Feature","properties":{"id":"point_wuxi_qingming","name":"无锡清名桥历史文化街区","type":"heritage_point","description":"以古运河为轴，两岸保存大量明清民居建筑。","category":"历史街区"},"geometry":{"type":"Point","coordinates":[120.31,31.56]}},
-    {"type":"Feature","properties":{"id":"point_suzhou_panmen","name":"苏州盘门","type":"heritage_point","description":"中国唯一保存完好的水陆城门，大运河苏州段标志性建筑。","category":"古城门"},"geometry":{"type":"Point","coordinates":[120.61,31.29]}}
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "canal_jiangsu",
+        "name": "京杭大运河（江苏段）",
+        "type": "segment",
+        "category": ""
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.75,
+            31.22
+          ],
+          [
+            120.7,
+            31.26
+          ],
+          [
+            120.63,
+            31.3
+          ],
+          [
+            120.58,
+            31.35
+          ],
+          [
+            120.45,
+            31.45
+          ],
+          [
+            120.35,
+            31.52
+          ],
+          [
+            120.3,
+            31.57
+          ],
+          [
+            120.25,
+            31.62
+          ],
+          [
+            120.1,
+            31.7
+          ],
+          [
+            119.97,
+            31.78
+          ],
+          [
+            119.88,
+            31.85
+          ],
+          [
+            119.73,
+            31.95
+          ],
+          [
+            119.6,
+            32.05
+          ],
+          [
+            119.55,
+            32.1
+          ],
+          [
+            119.5,
+            32.18
+          ],
+          [
+            119.45,
+            32.25
+          ],
+          [
+            119.43,
+            32.32
+          ],
+          [
+            119.42,
+            32.39
+          ],
+          [
+            119.43,
+            32.45
+          ],
+          [
+            119.44,
+            32.52
+          ],
+          [
+            119.46,
+            32.63
+          ],
+          [
+            119.47,
+            32.75
+          ],
+          [
+            119.45,
+            32.82
+          ],
+          [
+            119.35,
+            32.95
+          ],
+          [
+            119.28,
+            33.1
+          ],
+          [
+            119.22,
+            33.22
+          ],
+          [
+            119.18,
+            33.35
+          ],
+          [
+            119.15,
+            33.5
+          ],
+          [
+            119.1,
+            33.58
+          ],
+          [
+            119.02,
+            33.65
+          ],
+          [
+            118.85,
+            33.72
+          ],
+          [
+            118.65,
+            33.8
+          ],
+          [
+            118.45,
+            33.88
+          ],
+          [
+            118.28,
+            33.96
+          ],
+          [
+            118.05,
+            34.05
+          ],
+          [
+            117.95,
+            34.15
+          ],
+          [
+            117.85,
+            34.22
+          ],
+          [
+            117.65,
+            34.25
+          ],
+          [
+            117.45,
+            34.26
+          ],
+          [
+            117.19,
+            34.27
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_1",
+        "name": "刘堡减水闸",
+        "type": "heritage_point",
+        "category": "运河水利遗存"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.339826451795,
+          33.1487609552021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_2",
+        "name": "盂城驿",
+        "type": "heritage_point",
+        "category": "运河附属遗存"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.427141733991,
+          32.7668029748948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_3",
+        "name": "邵伯古堤",
+        "type": "heritage_point",
+        "category": "运河水利遗存"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.494340658808,
+          32.5226155371651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_4",
+        "name": "邵伯码头",
+        "type": "heritage_point",
+        "category": "运河水利遗存"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.494465298796,
+          32.5220761619743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_5",
+        "name": "个园",
+        "type": "heritage_point",
+        "category": "运河相关遗产"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.431723798635,
+          32.3951788497295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_6",
+        "name": "天宁寺行宫",
+        "type": "heritage_point",
+        "category": "运河相关遗产"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.425867496673,
+          32.3965640951648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_7",
+        "name": "汪鲁门住宅",
+        "type": "heritage_point",
+        "category": "运河相关遗产"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.428898403418,
+          32.3792616524364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_8",
+        "name": "卢绍绪盐商住宅",
+        "type": "heritage_point",
+        "category": "运河相关遗产"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.439935107399,
+          32.3800605085298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_9",
+        "name": "盐宗庙",
+        "type": "heritage_point",
+        "category": "运河相关遗产"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.440070911943,
+          32.3801914997345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_10",
+        "name": "瘦西湖",
+        "type": "heritage_point",
+        "category": "运河综合遗存"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.40828626242,
+          32.4052393944221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_11",
+        "name": "淮扬运河扬州段",
+        "type": "heritage_point",
+        "category": "运河综合遗存"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.439317966632,
+          32.4123530226641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_12",
+        "name": "清口枢纽",
+        "type": "heritage_point",
+        "category": "运河综合遗存"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.938161518178,
+          33.5386287397916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_13",
+        "name": "漕运总督署遗址",
+        "type": "heritage_point",
+        "category": "运河相关遗产"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.132767025062,
+          33.500870286736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_14",
+        "name": "清江大闸",
+        "type": "heritage_point",
+        "category": "运河水利遗存"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.024336649364,
+          33.5886700747045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_15",
+        "name": "洪泽湖大堤（淮安段）",
+        "type": "heritage_point",
+        "category": "运河水利遗存"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.800177864251,
+          33.2184790206447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_16",
+        "name": "双金闸",
+        "type": "heritage_point",
+        "category": "运河水利遗存"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.880320632679,
+          33.5578567508825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_17",
+        "name": "淮扬运河淮安段",
+        "type": "heritage_point",
+        "category": "运河水利遗存"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.089621685817,
+          33.5322286368667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_18",
+        "name": "龙王庙行宫",
+        "type": "heritage_point",
+        "category": "运河相关遗产"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.108194702658,
+          34.0284834634587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_19",
+        "name": "中运河宿迁段",
+        "type": "heritage_point",
+        "category": "大运河世界级文化遗产点"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.300433700722,
+          33.9451890187908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_20",
+        "name": "江南运河无锡市区段",
+        "type": "heritage_point",
+        "category": "运河水利遗存"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.296749922074,
+          31.562368007244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_21",
+        "name": "清明桥历史文化街区",
+        "type": "heritage_point",
+        "category": "运河相关遗产"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.305701754392,
+          31.5556318276968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_22",
+        "name": "江南运河常州市区段",
+        "type": "heritage_point",
+        "category": "运河水利遗存"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.011553110729,
+          31.7217544700862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_23",
+        "name": "江南运河苏州段",
+        "type": "heritage_point",
+        "category": "运河水利遗存"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.51720720299,
+          31.3524986047747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_24",
+        "name": "盘门",
+        "type": "heritage_point",
+        "category": "运河水利设施"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.606762069421,
+          31.2843674875342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_25",
+        "name": "宝带桥",
+        "type": "heritage_point",
+        "category": "运河水利设施"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.64320624392,
+          31.2516191833052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_26",
+        "name": "山塘河历史文化街区",
+        "type": "heritage_point",
+        "category": "运河相关遗产"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.591415861141,
+          31.3122873191743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_27",
+        "name": "平江历史文化街区",
+        "type": "heritage_point",
+        "category": "运河相关遗产"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.623891081139,
+          31.3101007763118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_28",
+        "name": "吴江古纤道",
+        "type": "heritage_point",
+        "category": "运河相关遗产"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.654891741374,
+          31.1338866054383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_59",
+        "name": "汉楚王墓群",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.172326604501,
+          34.2463050899467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_60",
+        "name": "徐州墓群",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.172326604501,
+          34.2463050899467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_61",
+        "name": "户部山古建筑群",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.176711270256,
+          34.2500758484326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_62",
+        "name": "刘林遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.791063716085,
+          34.5151337288063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_63",
+        "name": "梁王城遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.79559206569,
+          34.5033721197061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_64",
+        "name": "太平天国忠王府",
+        "type": "heritage_point",
+        "category": "革命遗址及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.617899328934,
+          31.3194147472707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_65",
+        "name": "云岩寺塔（含断梁殿）",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.56980720492,
+          31.3319164703782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_66",
+        "name": "苏州文庙及石刻",
+        "type": "heritage_point",
+        "category": "石窟寺及石刻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.613219025435,
+          31.290687941658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_67",
+        "name": "保圣寺罗汉像",
+        "type": "heritage_point",
+        "category": "石刻及其他"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.860993672705,
+          31.2655654284431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_68",
+        "name": "玄妙观三清殿",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.615609348583,
+          31.3083728063553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_69",
+        "name": "瑞光塔",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.608002252442,
+          31.2850208525314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_70",
+        "name": "罗汉院双塔及正殿遗址",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.623172244489,
+          31.3025171895272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_71",
+        "name": "彩衣堂",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.730672627503,
+          31.6361873355279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_72",
+        "name": "宝带桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.64320624392,
+          31.2516191833052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_73",
+        "name": "崇教兴福寺塔",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.737866582818,
+          31.6413166603406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_74",
+        "name": "紫金庵罗汉像",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.374362704604,
+          31.0554259879908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_75",
+        "name": "报恩寺塔",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.608976702814,
+          31.3182469694735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_76",
+        "name": "太仓石拱桥（含周桥、金泾桥、井亭桥、周泾桥、高桥）",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.099687936438,
+          31.4423697274147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_77",
+        "name": "盘门",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.606762069421,
+          31.2843674875342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_78",
+        "name": "轩辕宫正殿",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.350832428413,
+          31.0494774209619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_79",
+        "name": "寂鉴寺石殿",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.466920113065,
+          31.2916544881809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_80",
+        "name": "张溥宅第",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.611136382044,
+          31.3133671867806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_81",
+        "name": "全晋会馆",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.625050032045,
+          31.3089350901552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_82",
+        "name": "师俭堂",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.493831393527,
+          30.9108738866893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_83",
+        "name": "俞樾旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.607922717191,
+          31.3050972052555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_84",
+        "name": "春在楼",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.393068938864,
+          31.0754386439095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_85",
+        "name": "草鞋山遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.7882423303,
+          31.3687116259741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_86",
+        "name": "东山村遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.398971578897,
+          31.9242063146747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_87",
+        "name": "赵陵山遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.914136224296,
+          31.2640198941829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_88",
+        "name": "甲辰巷砖塔",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.628133437698,
+          31.304449343962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_89",
+        "name": "开元寺无梁殿",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.607031128508,
+          31.2889475560295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_90",
+        "name": "玉燕堂",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.841128766677,
+          31.1091881041136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_91",
+        "name": "秦峰塔",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.990623017305,
+          31.2630412337834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_92",
+        "name": "慈云寺塔",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.494492339888,
+          30.9109151558043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_93",
+        "name": "苏州织造署遗址",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.623899896419,
+          31.2955754374843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_94",
+        "name": "卫道观前潘宅",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.62376611378,
+          31.309796730592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_95",
+        "name": "燕园",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.732315603082,
+          31.6443697400067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_96",
+        "name": "先蚕祠",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.655591939056,
+          30.9001343825379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_97",
+        "name": "耕乐堂",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.704943993317,
+          31.1537467980626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_98",
+        "name": "东吴大学旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.630202512797,
+          31.2993159999505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_99",
+        "name": "天香小筑",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.613243120325,
+          31.295931092125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_100",
+        "name": "常熟言子祠",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.737056494298,
+          31.6359079639733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_101",
+        "name": "淹城遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.915561809542,
+          31.6985726969557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_102",
+        "name": "瞿秋白故居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.940646780829,
+          31.7771666152401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_103",
+        "name": "张太雷故居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.950656876288,
+          31.7611032661073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_104",
+        "name": "中华曙猿化石地点",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.551356591268,
+          31.5310996807155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_105",
+        "name": "近园",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.947790809126,
+          31.7785656331697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_106",
+        "name": "新四军江南指挥部旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.338143208568,
+          31.8289948931616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_107",
+        "name": "北港明代楠木厅",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.949200350638,
+          31.7738351852886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_108",
+        "name": "清凉寺",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.949072968709,
+          31.7608483566768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_109",
+        "name": "天宁寺",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.958421143049,
+          31.7705442238942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_110",
+        "name": "管干贞故居",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.950073927572,
+          31.7733369413188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_111",
+        "name": "太平兴国石经幢",
+        "type": "heritage_point",
+        "category": "石刻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.962893794451,
+          31.7656213905461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_112",
+        "name": "寄畅园",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.259901681334,
+          31.5765800547438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_113",
+        "name": "徐霞客故居及晴山堂石刻",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.31217988633,
+          31.7066036019941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_114",
+        "name": "国山碑",
+        "type": "heritage_point",
+        "category": "石窟寺及石刻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.646467990855,
+          31.2944874990469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_115",
+        "name": "薛福成故居建筑群",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.28471218743,
+          31.5672892106957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_116",
+        "name": "骆驼墩遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6962819966,
+          31.3508569148582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_117",
+        "name": "宜兴窑址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.535517915987,
+          31.2658636240174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_118",
+        "name": "鸿山墓群",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.505184875432,
+          31.4863427309921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_119",
+        "name": "泰伯庙和墓",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.40328352526,
+          31.575441894997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_120",
+        "name": "惠山古镇祠堂群",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.262869947916,
+          31.5758744493923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_121",
+        "name": "东林书院",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.297360188455,
+          31.5731154608159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_122",
+        "name": "昭嗣堂",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.441185639065,
+          31.4485524040779
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_123",
+        "name": "二泉书院及石刻",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.25944938511,
+          31.5758492805797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_124",
+        "name": "阿炳故居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.290933391354,
+          31.5732333362649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_125",
+        "name": "荣氏梅园",
+        "type": "heritage_point",
+        "category": "近现代建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.213275680961,
+          31.5502190994919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_127",
+        "name": "佘城遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.304264981586,
+          31.8371489701635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_128",
+        "name": "阖闾城遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.118648788529,
+          31.5145678174574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_129",
+        "name": "大窑路窑群遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.309425058617,
+          31.5497940416724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_130",
+        "name": "蜀山窑群",
+        "type": "heritage_point",
+        "category": "石窟寺及石刻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.850135292953,
+          31.2657299759509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_131",
+        "name": "兴国寺塔",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.254387431096,
+          31.898993776155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_132",
+        "name": "周王庙及碑刻",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.810294990782,
+          31.3592721894909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_133",
+        "name": "适园",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.261730280565,
+          31.8977482464409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_134",
+        "name": "惠山寺庙经幢",
+        "type": "heritage_point",
+        "category": "石窟寺及石刻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.260599096172,
+          31.575739612251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_135",
+        "name": "黄山炮台遗址",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.275911792414,
+          31.9287363748473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_136",
+        "name": "小娄巷建筑群",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.292851223791,
+          31.5715593186843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_137",
+        "name": "刘氏兄弟故居",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.253298152059,
+          31.8997682879208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_138",
+        "name": "茂新面粉厂旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.281724653957,
+          31.566141962255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_139",
+        "name": "国民党江阴要塞司令部旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.265014937211,
+          31.9013873712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_140",
+        "name": "无锡县商会旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.29106335893,
+          31.5788332561766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_141",
+        "name": "秦邦宪故居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.29059652726,
+          31.570783060778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_142",
+        "name": "宜兴伏溪徐氏宗祠",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.818473540299,
+          31.351400900796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_143",
+        "name": "荡口华氏老义庄",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.542644677069,
+          31.5213184136236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_144",
+        "name": "江阴蚕种场",
+        "type": "heritage_point",
+        "category": "其他"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.469556488662,
+          31.7486678695419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_145",
+        "name": "何园",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.436826283688,
+          32.3817629810763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_146",
+        "name": "个园",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.431723798635,
+          32.3951788497295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_147",
+        "name": "扬州城遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.404179596477,
+          32.422786459655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_148",
+        "name": "盂城驿",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.427141733991,
+          32.7668029748948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_149",
+        "name": "龙虬庄遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.501497768903,
+          32.8255541141741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_150",
+        "name": "普哈丁墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.4424722967,
+          32.3910545230828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_151",
+        "name": "莲花桥和白塔",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.409740671456,
+          32.4033365620508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_152",
+        "name": "吴氏宅第",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.439936012171,
+          32.3898914473296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_153",
+        "name": "扬州大明寺",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.399054583946,
+          32.4175611635803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_154",
+        "name": "小盘谷",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.434153614464,
+          32.3830850711789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_155",
+        "name": "高邮当铺",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.422045807916,
+          32.7876260293647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_156",
+        "name": "朱自清故居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.437534057877,
+          32.3898089373037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_157",
+        "name": "庙山汉墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.281778724576,
+          32.3936553684281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_158",
+        "name": "史可法墓祠",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.427802728096,
+          32.3972066160224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_159",
+        "name": "王氏盐商住宅",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.428678666607,
+          32.3800451964403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_160",
+        "name": "贾氏盐商住宅",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.433817930119,
+          32.3837248471871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_161",
+        "name": "卢氏盐商住宅",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.439842972083,
+          32.3804970707502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_162",
+        "name": "逸圃",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.430797280238,
+          32.3941803866039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_163",
+        "name": "扬州崇宁寺",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.425984857288,
+          32.3995525032691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_164",
+        "name": "王氏小园",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.434898596537,
+          32.3920822817961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_165",
+        "name": "隋炀帝陵",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.385374328422,
+          32.4164484061181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_166",
+        "name": "西方寺大殿",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.419558594151,
+          32.3947057241478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_167",
+        "name": "仙鹤寺",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.421637759216,
+          32.385800567663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_168",
+        "name": "周恩来故居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.130134353514,
+          33.5016947151356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_169",
+        "name": "明祖陵",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.463792062786,
+          33.0770576052768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_170",
+        "name": "洪泽湖大堤",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.800177864251,
+          33.2184790206447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_171",
+        "name": "淮安府衙",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.133728655705,
+          33.5059596975115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_172",
+        "name": "泗州城遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.471535982016,
+          33.0255469680631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_173",
+        "name": "文通塔",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.126344252363,
+          33.5054874252624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_174",
+        "name": "月塔",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.567789032196,
+          33.9155410987669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_175",
+        "name": "青莲岗遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.274996443405,
+          33.7145011172902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_176",
+        "name": "第一山题刻",
+        "type": "heritage_point",
+        "category": "石刻及其他"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.486266732297,
+          33.0126240274839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_177",
+        "name": "新四军军部旧址（黄花塘）",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.738067444415,
+          32.8820819476809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_178",
+        "name": "中共中央华中分局旧址",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.137775132086,
+          33.4939580235465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_179",
+        "name": "龙王庙行宫",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.108194702658,
+          34.0284834634587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_180",
+        "name": "三庄墓群",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.627950472489,
+          33.8362282802773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_181",
+        "name": "韩井遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.212445910786,
+          33.585210177123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_182",
+        "name": "洋河地下酒窖",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.372406936906,
+          33.7791505050536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_183",
+        "name": "海春轩塔",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.276811385926,
+          32.8282137411975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_184",
+        "name": "新四军盐阜区抗日阵亡将士纪念塔",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.148898280207,
+          33.3861586357022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_247",
+        "name": "焦山碑林",
+        "type": "heritage_point",
+        "category": "石刻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.473263563635,
+          32.2334091297331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_248",
+        "name": "镇江英国领事馆旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.420063427775,
+          32.2101158082718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_249",
+        "name": "昭关石塔",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.419147718519,
+          32.2103553117458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_250",
+        "name": "城上村遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.169533096307,
+          31.9771968340213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_251",
+        "name": "葛城遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.426224120355,
+          32.2091627876312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_252",
+        "name": "铁瓮城遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.447167293419,
+          32.2099818025502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_253",
+        "name": "春城土墩墓群",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.501980094569,
+          32.0046408338198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_254",
+        "name": "烟墩山墓地",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.667639678107,
+          32.2012264954965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_255",
+        "name": "甘露寺铁塔",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.446023282315,
+          32.213760124823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_259",
+        "name": "九里山白云洞古生物化石遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.157623635604,
+          34.2953307987522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_260",
+        "name": "徐州圣心堂",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑 - 革命纪念建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.180344061812,
+          34.2564524212898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_261",
+        "name": "李可染旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.182917225419,
+          34.2522874751827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_262",
+        "name": "扬州山陕会馆",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.434756041944,
+          32.3939282102354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_263",
+        "name": "翠屏山窑址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.266864161953,
+          34.2456697970095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_264",
+        "name": "徐州乾隆行官",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.174385454695,
+          34.2457365035483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_265",
+        "name": "徐州韩桥煤矿遗址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.428588399541,
+          34.4199803807113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_266",
+        "name": "中国人民解放军华东野战军第三野战军前委司令部旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.440631085575,
+          34.4369725955541
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_267",
+        "name": "土山汉墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.174705990054,
+          34.2472886789823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_268",
+        "name": "云龙山摩崖造像",
+        "type": "heritage_point",
+        "category": "石刻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.161814102415,
+          34.2344216617059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_269",
+        "name": "徐海道署",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.171856361914,
+          34.2572697281362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_270",
+        "name": "石户城遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.312234912065,
+          34.4270301728786
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_271",
+        "name": "阎桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.146112258778,
+          34.0794456358496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_272",
+        "name": "向阳渠",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.266069197243,
+          34.4774952861353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_273",
+        "name": "小徐庄遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.332300070257,
+          34.1834134588334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_274",
+        "name": "赵信隆酱园店",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.059681542401,
+          34.1721285721676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_275",
+        "name": "王杰烈士墓",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑 - 革命纪念建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.988051863181,
+          34.2633712075678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_276",
+        "name": "黄茅冈摩崖题刻",
+        "type": "heritage_point",
+        "category": "石刻及其他"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.172505008673,
+          34.2448499918709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_277",
+        "name": "土山关帝庙",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.827460995874,
+          34.2196301644996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_278",
+        "name": "双古堆古墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.204824018754,
+          34.2449367386853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_279",
+        "name": "丰县文庙大成殿",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.176569446808,
+          34.2636663128436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_280",
+        "name": "沛县大风歌碑",
+        "type": "heritage_point",
+        "category": "石刻及其他"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.918144528636,
+          34.7256879700498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_281",
+        "name": "阎尔梅墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.760619840875,
+          34.7634023892444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_282",
+        "name": "沛县晓明楼",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.918762812964,
+          34.7338927452693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_283",
+        "name": "越城遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.58482850095,
+          31.2507940800932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_284",
+        "name": "唐寅墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.581594813257,
+          31.2733062304311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_285",
+        "name": "五人墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.574387890978,
+          31.3249427612289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_286",
+        "name": "城隍庙工字殿",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.608450416575,
+          31.3070388063925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_287",
+        "name": "瑞云峰",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.447942296107,
+          31.9434135524974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_288",
+        "name": "张士诚纪功碑",
+        "type": "heritage_point",
+        "category": "石窟寺及石刻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.609233198783,
+          31.3187685870776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_289",
+        "name": "铁铃关",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.556406862438,
+          31.307159810341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_290",
+        "name": "寒山寺",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.557485287298,
+          31.3102695090342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_291",
+        "name": "艺圃",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.610675644901,
+          31.3034469981181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_292",
+        "name": "戒幢律寺",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.576712375216,
+          31.3108094586211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_293",
+        "name": "横塘驿站",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.573607464283,
+          31.2723749165054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_294",
+        "name": "申时行墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.572065898669,
+          31.2174957302316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_295",
+        "name": "范文正公忠烈庙及天平山庄",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.491367467004,
+          31.2805863541031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_296",
+        "name": "王鏊祠",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.602755725882,
+          31.3061329421999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_297",
+        "name": "灭渡桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.63550026066,
+          31.2845890582447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_298",
+        "name": "五峰园",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.599266636346,
+          31.3129556886674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_299",
+        "name": "苏州美术专科学校旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.57343236693,
+          31.2275508513467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_300",
+        "name": "胥门",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.601951334712,
+          31.2932286037449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_301",
+        "name": "文起堂",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.618973575281,
+          31.3042684870332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_302",
+        "name": "惠荫园",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.620488941843,
+          31.3093614619223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_303",
+        "name": "大石巷吴宅",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.609520320581,
+          31.2996588846358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_304",
+        "name": "江苏巡抚衙门旧址",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.611124902692,
+          31.2938283278295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_305",
+        "name": "江苏按察使司旧址",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.604732616488,
+          31.2967238274548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_306",
+        "name": "潘世恩宅",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.620022157805,
+          31.3063051684959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_307",
+        "name": "吴云宅园",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.608941052308,
+          31.3038190534414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_308",
+        "name": "吴门桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.606086459795,
+          31.2826076897668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_309",
+        "name": "玉涵堂",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.590813068943,
+          31.3131325789691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_310",
+        "name": "畅园",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.604057333869,
+          31.2990385465324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_311",
+        "name": "行春桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.577696290438,
+          31.2499530450069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_312",
+        "name": "虎丘剑池及摩崖石刻",
+        "type": "heritage_point",
+        "category": "石窟寺及石刻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.56994950458,
+          31.3314962573724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_313",
+        "name": "章太炎旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.613896209308,
+          31.2983623552777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_314",
+        "name": "尚志堂吴宅",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.614349979171,
+          31.3181209048871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_315",
+        "name": "三茅观巷沈宅",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.601731694145,
+          31.3095710420049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_316",
+        "name": "苏州关税务司旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.632360888725,
+          31.2837685246723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_317",
+        "name": "志仁里民国建筑",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.597118140921,
+          31.3136758850208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_318",
+        "name": "爱庆堂",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.492801286309,
+          30.9095547313262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_319",
+        "name": "普济桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.575790048933,
+          31.3236813441872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_320",
+        "name": "范氏义庄旧址",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.607942469434,
+          31.3090531764021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_321",
+        "name": "景海女子师范学校旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.63065041832,
+          31.2999923441919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_322",
+        "name": "韩世忠墓碑",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.485604807668,
+          31.2560296245689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_323",
+        "name": "楞严经石刻",
+        "type": "heritage_point",
+        "category": "石窟寺及石刻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.362302354246,
+          31.2832765031281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_324",
+        "name": "蒯祥墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.42450972193,
+          31.2158082764009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_325",
+        "name": "楠木厅及石刻艺术品",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.613219025435,
+          31.290687941658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_326",
+        "name": "朱公井亭",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.389574973939,
+          31.0747710962263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_327",
+        "name": "三山岛遗址及哺乳动物化石地点",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.283465403776,
+          31.0231197070039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_328",
+        "name": "大觉寺桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.783743982698,
+          31.2183542573496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_329",
+        "name": "光福寺塔",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.3768799496,
+          31.2922797291239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_330",
+        "name": "林屋山摩崖题刻",
+        "type": "heritage_point",
+        "category": "石窟寺及石刻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.417382559567,
+          31.2620083186458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_331",
+        "name": "小王山摩崖题刻",
+        "type": "heritage_point",
+        "category": "石窟寺及石刻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.423478168277,
+          31.2644355323733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_332",
+        "name": "七贤巷门",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.277853397981,
+          31.1523297359703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_333",
+        "name": "韩村铺",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.249415428254,
+          31.1350987424704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_334",
+        "name": "锦绣堂",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.272589993014,
+          31.1514069564573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_335",
+        "name": "汇乐堂",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.352447305229,
+          31.07193927745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_336",
+        "name": "徐氏宗祠",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.272366773257,
+          31.1563106428849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_337",
+        "name": "仁本堂",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.229188491217,
+          31.119051382668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_338",
+        "name": "蔡少渔旧居",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.502264925511,
+          31.2462426168438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_339",
+        "name": "遂高堂",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.352780044509,
+          31.0750193198313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_340",
+        "name": "冯桂芬旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.50420405738,
+          31.2447382531468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_341",
+        "name": "叶圣陶墓及执教处旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.860562296379,
+          31.2657978713434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_342",
+        "name": "沈周墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.709568796935,
+          31.4860577527341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_343",
+        "name": "文徵明墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.591074697364,
+          31.3555409046226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_344",
+        "name": "陆慕御窑遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.601817544347,
+          31.3571188288974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_345",
+        "name": "斜塘土地庙及永安桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.71566399456,
+          31.2731307059527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_346",
+        "name": "同里镇",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.713033959864,
+          31.1507333532575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_347",
+        "name": "王锡阐墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.487904055732,
+          30.9063950083576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_348",
+        "name": "运河古纤道",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.654891741374,
+          31.1338866054383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_349",
+        "name": "陈去病旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.706145464408,
+          31.1503015378819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_350",
+        "name": "张应春烈士墓",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.763514746151,
+          31.0055556829772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_351",
+        "name": "徐灵胎墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.685086895781,
+          31.097346267373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_352",
+        "name": "吴江文庙",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.640866672215,
+          31.1515752241753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_353",
+        "name": "志德堂",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.491675079189,
+          30.9061523143635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_354",
+        "name": "苏嘉铁路 75 号日军炮楼",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.688887524851,
+          30.8955291771214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_355",
+        "name": "洪恩桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.371152948528,
+          31.0887999096888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_356",
+        "name": "广福桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.581453961227,
+          31.3206225067709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_357",
+        "name": "宏寿堂",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.689735794947,
+          31.9220662682858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_358",
+        "name": "崇本堂",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.706870876787,
+          31.1539010848328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_359",
+        "name": "嘉荫堂",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.707281767428,
+          31.1533722710429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_360",
+        "name": "广福村遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.918067041066,
+          31.4085581763446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_361",
+        "name": "中和桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.652106399146,
+          30.9022416849084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_362",
+        "name": "周宫傅祠",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.696502786934,
+          30.9838144059148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_363",
+        "name": "仲雍墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.726911634822,
+          31.6431096382918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_364",
+        "name": "言子墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.729637467393,
+          31.6433475701555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_365",
+        "name": "瞿式耜墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.690814206499,
+          31.6623634675266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_366",
+        "name": "王鈇墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.695281162596,
+          31.6519613507561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_367",
+        "name": "王石谷墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.705321930916,
+          31.6473871460586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_368",
+        "name": "翁同龢墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.672852577434,
+          31.6700439228415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_369",
+        "name": "黄公望墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.674176325985,
+          31.6769038544091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_370",
+        "name": "兴福寺",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.709024147105,
+          31.6616746528186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_371",
+        "name": "钱谦益、柳如是墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.68880121866,
+          31.65595556793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_372",
+        "name": "四高僧墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.713160084673,
+          31.6623736429549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_373",
+        "name": "瞿景淳墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.687636223796,
+          31.6575313755255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_374",
+        "name": "严讷宅",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.735064408727,
+          31.6365435983188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_375",
+        "name": "铁琴铜剑楼",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.827123033049,
+          31.6261525205226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_376",
+        "name": "赵园、曾园",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.725271441281,
+          31.6374628302431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_377",
+        "name": "严天池墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.698950210671,
+          31.6165151878782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_378",
+        "name": "北新桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.375082041972,
+          30.9275778634648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_379",
+        "name": "印应雷墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.69215804952,
+          31.6197841642405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_380",
+        "name": "致堂姚宅",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.955832221107,
+          31.6062412281072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_381",
+        "name": "月河桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.866063439604,
+          31.693303513476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_382",
+        "name": "王淦昌旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.951002284194,
+          31.603033511953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_383",
+        "name": "双桥及沿河建筑",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.839721701848,
+          31.108632627581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_384",
+        "name": "直殿窑遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.875068466331,
+          31.1380178017429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_385",
+        "name": "俞家典当",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.507739183912,
+          31.250787940816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_386",
+        "name": "玉龙桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.784223907169,
+          31.3216401051516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_387",
+        "name": "叶楚伧旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.614364147142,
+          31.3001543572354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_388",
+        "name": "陈墓区公所旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.889539700213,
+          31.1730849898679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_389",
+        "name": "天福三桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.706718678226,
+          31.1537856319868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_390",
+        "name": "徐公桥乡村改进试验区旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.119020173266,
+          31.2902062496828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_391",
+        "name": "王锡爵旧居及赵孟頫书法碑",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.100174544908,
+          31.4434182906498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_392",
+        "name": "龚氏雕花厅",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.052311084527,
+          31.5608983033165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_393",
+        "name": "维新遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.043091296665,
+          31.4899210944213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_394",
+        "name": "新毛粮仓",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.116629382376,
+          31.534573005815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_395",
+        "name": "宋文治旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.104613630052,
+          31.4485062450459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_396",
+        "name": "樊村泾遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.112124966214,
+          31.4276902513632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_397",
+        "name": "香山石室土墩群",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.388094442309,
+          31.9242174120786
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_398",
+        "name": "徐家湾遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.624737779912,
+          31.8322093016019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_399",
+        "name": "洪济桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.421616334529,
+          30.8755282795855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_400",
+        "name": "赵元任旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.949643280574,
+          31.7688708059688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_401",
+        "name": "新坊桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.951901440128,
+          31.768049721697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_402",
+        "name": "吕宫府",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.94974128868,
+          31.7736960728347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_403",
+        "name": "常州文庙大成殿",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.952831252672,
+          31.7740208649149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_404",
+        "name": "恽鸿仪宅",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.947766280874,
+          31.7684697042074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_405",
+        "name": "吕思勉宅",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.947907650448,
+          31.7793240716794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_406",
+        "name": "临清会馆",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.950089511374,
+          31.7880471534518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_407",
+        "name": "武进医院病房楼旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.949770951362,
+          31.7755528248993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_408",
+        "name": "红梅阁",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.962026977416,
+          31.7700556468698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_409",
+        "name": "文笔塔",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.963120839732,
+          31.7677490184247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_410",
+        "name": "唐荆川墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.915104835263,
+          31.7629653602888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_411",
+        "name": "未园",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.944281984237,
+          31.7823474443361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_412",
+        "name": "盛宣怀旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.944263486613,
+          31.7708616637407
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_413",
+        "name": "恒源畅厂旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92657423443,
+          31.7851243841484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_414",
+        "name": "中山纪念堂",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.942731415597,
+          31.7770995677035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_415",
+        "name": "阖闾城遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.118648788529,
+          31.5145678174574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_416",
+        "name": "田舍村隋墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.931951960569,
+          31.7430523517185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_417",
+        "name": "恽南田墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.967690225673,
+          31.6763026121444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_418",
+        "name": "寺墩遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.075001348414,
+          31.8164892755456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_419",
+        "name": "礼嘉王氏宗祠",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.011318934826,
+          31.6258321410069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_420",
+        "name": "白龙庙",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.098252024545,
+          31.7648903806257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_421",
+        "name": "万缘桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.900799161848,
+          31.670818219522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_422",
+        "name": "五洞桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.90771349462,
+          31.7963443509824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_423",
+        "name": "李公朴旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.949157465468,
+          31.7209803325264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_424",
+        "name": "圩墩遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.047436504419,
+          31.7139576681621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_425",
+        "name": "戚机厂旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.041916119281,
+          31.7227111940804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_426",
+        "name": "戴王府遗址",
+        "type": "heritage_point",
+        "category": "近现代史迹及革命纪念建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.563028175658,
+          31.7409710732167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_427",
+        "name": "段玉裁墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.401748433439,
+          31.7461565345346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_428",
+        "name": "庄城桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.538154518998,
+          31.8415860278552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_429",
+        "name": "金坛慰安所旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.562586664305,
+          31.7377773722903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_430",
+        "name": "砖桥春华亭题刻",
+        "type": "heritage_point",
+        "category": "石刻及其他"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.45101458661,
+          31.55071098906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_431",
+        "name": "赫拉普华墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.049528508531,
+          31.7271355063313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_432",
+        "name": "史贻直墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.493475406717,
+          31.4592894100879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_433",
+        "name": "神墩遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.110556442588,
+          31.7049883050495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_434",
+        "name": "勤塘山遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.458134774621,
+          31.4023497713536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_435",
+        "name": "牛场窑群",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.495851148304,
+          31.2992267773296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_436",
+        "name": "社头桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.516960809557,
+          31.4912871420496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_437",
+        "name": "官联桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.620737904374,
+          31.2948951502635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_438",
+        "name": "恒源畅厂旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92657423443,
+          31.7851243841484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_439",
+        "name": "中山纪念堂",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.942731415597,
+          31.7770995677035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_440",
+        "name": "阖闾城遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.970658983632,
+          31.6750580595588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_441",
+        "name": "田舍村隋墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.931951960569,
+          31.7430523517185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_442",
+        "name": "恽南田墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.967690225673,
+          31.6763026121444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_443",
+        "name": "寺墩遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.075001348414,
+          31.8164892755456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_444",
+        "name": "礼嘉王氏宗祠",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.011318934826,
+          31.6258321410069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_445",
+        "name": "白龙庙",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.096273729855,
+          31.7640157228511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_446",
+        "name": "万缘桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.900799161848,
+          31.670818219522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_447",
+        "name": "五洞桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.90771349462,
+          31.7963443509824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_448",
+        "name": "李公朴旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.949157465468,
+          31.7209803325264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_449",
+        "name": "圩墩遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.047436504419,
+          31.7139576681621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_450",
+        "name": "戚机厂旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.041916119281,
+          31.7227111940804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_451",
+        "name": "戴王府遗址",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.970658983632,
+          31.6750580595588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_452",
+        "name": "段玉裁墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.401748433439,
+          31.7461565345346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_453",
+        "name": "庄城桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.538154518998,
+          31.8415860278552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_454",
+        "name": "金坛慰安所旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.562586664305,
+          31.7377773722903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_455",
+        "name": "甓桥淳化阁帖石刻",
+        "type": "heritage_point",
+        "category": "石刻及其他"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.45101458661,
+          31.55071098906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_456",
+        "name": "合剌普华墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.049528508531,
+          31.7271355063313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_457",
+        "name": "史贻直墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.493475406717,
+          31.4592894100879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_458",
+        "name": "神墩遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.110556442588,
+          31.7049883050495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_459",
+        "name": "秦堂山遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.458134774621,
+          31.4023497713536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_460",
+        "name": "牛场窑群",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.495851148304,
+          31.2992267773296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_461",
+        "name": "舍头桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.516960809557,
+          31.4912871420496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_462",
+        "name": "观莲桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.620737904374,
+          31.2948951502635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_463",
+        "name": "无锡县城隍庙旧址",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.286233462857,
+          31.5698055524517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_464",
+        "name": "陆定一故居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.282601637294,
+          31.6390011163053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_465",
+        "name": "无锡县图书馆旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.290511047722,
+          31.5735409875767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_466",
+        "name": "钱锺书故居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.286914527399,
+          31.5686556546081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_467",
+        "name": "无锡县学旧址",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.287832459246,
+          31.5670998649113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_468",
+        "name": "锡金公园旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.289354667498,
+          31.5748222835016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_469",
+        "name": "北仓门蚕丝仓库",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.340156047901,
+          31.5364106023028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_470",
+        "name": "顾毓琇故居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.290889094713,
+          31.5667392029207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_471",
+        "name": "缪公馆",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.35502912,
+          31.6149428984734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_472",
+        "name": "张闻天旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.286644561016,
+          31.5656637782743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_473",
+        "name": "荣德生旧居",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.286974319582,
+          31.5677323413598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_474",
+        "name": "三里桥天主堂",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.275446720203,
+          31.5855734783754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_475",
+        "name": "惠山泥人厂旧址",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.263818199252,
+          31.5784001215698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_476",
+        "name": "荣巷近代建筑群",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.230674176513,
+          31.55211497119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_477",
+        "name": "鼋头渚近代园林（含横云山庄和七十二峰山馆）",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.215485641681,
+          31.5188421855533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_478",
+        "name": "蠡园及渔庄",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.2492093665,
+          31.5134098328179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_479",
+        "name": "大浮秦氏墓群",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.220454327713,
+          31.4640422956536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_480",
+        "name": "秦金墓",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.254292174936,
+          31.647629376578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_481",
+        "name": "宝界桥",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.239082136358,
+          31.5150069643131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_482",
+        "name": "太湖工人疗养院",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.209968916298,
+          31.5279025314925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_483",
+        "name": "倪瓒墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.360881642256,
+          31.6289746262159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_484",
+        "name": "彭祖墩遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.262548280174,
+          31.571763689264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_485",
+        "name": "荡口华氏建筑群",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.546411760427,
+          31.5201154933527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_486",
+        "name": "姚桐斌故居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.476088950185,
+          31.6990896995201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_487",
+        "name": "宛山石塔",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.524849841874,
+          31.5880019503984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_488",
+        "name": "蔡鸿生旧宅",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.542526065965,
+          31.5175548026941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_489",
+        "name": "春雷造船厂船坞",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.354866384358,
+          31.6088129032896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_490",
+        "name": "华学士坊",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.363060319648,
+          31.5763037368737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_491",
+        "name": "新四军六师师部旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.42991369983,
+          31.6819058373911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_492",
+        "name": "二泉书院（含点易台铭四面碑）",
+        "type": "heritage_point",
+        "category": "石刻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.258900962178,
+          31.5757697371565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_493",
+        "name": "秦观墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.242835178089,
+          31.5741694111338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_494",
+        "name": "安阳书院旧址",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.113312381753,
+          31.5864902363354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_495",
+        "name": "李金镛宅",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.238104265731,
+          31.6474192212689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_496",
+        "name": "陆墟桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.083833033341,
+          31.5750948014942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_497",
+        "name": "匡村中学旧址",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.12793001338,
+          31.62251134512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_498",
+        "name": "华圻小学旧址",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.142794840215,
+          31.6395094603856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_499",
+        "name": "西漳蚕种场旧址",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.292468336674,
+          31.6420999211703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_500",
+        "name": "心经碑",
+        "type": "heritage_point",
+        "category": "石刻及其他"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.344165804331,
+          31.9000208263097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_501",
+        "name": "江阴文庙",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.253890162056,
+          31.9012553759689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_502",
+        "name": "祁头山遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.31038520182,
+          31.8842133735884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_503",
+        "name": "锡澄运河南、北新桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.258479597724,
+          31.6471789979666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_504",
+        "name": "私立尚仁初级商科职业学校旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.282943739921,
+          31.6884423423378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_505",
+        "name": "广济古泉",
+        "type": "heritage_point",
+        "category": "其他"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.26246248153,
+          31.9020919692938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_506",
+        "name": "新四军标语",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.616945866186,
+          31.148902386129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_507",
+        "name": "文昌阁",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.364385700057,
+          31.5628306535197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_508",
+        "name": "东坡书院",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.854751338577,
+          31.2621955465413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_509",
+        "name": "螺丝墩遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.425997429469,
+          31.4379012849017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_510",
+        "name": "龙头岕窑址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.812157916523,
+          31.2325104806794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_511",
+        "name": "徐义庄祠",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.813632591031,
+          31.3550874507221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_512",
+        "name": "瀛园",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.806997697275,
+          31.3593559207442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_513",
+        "name": "周培源故居",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.932390949066,
+          31.4228372932071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_514",
+        "name": "扬州天主教耶稣圣心堂",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.440906540133,
+          32.3845598061178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_515",
+        "name": "绿杨旅社",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.428160817455,
+          32.3853829501986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_516",
+        "name": "文峰塔",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.421107807318,
+          32.3676030082742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_517",
+        "name": "岭南会馆",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.432645938857,
+          32.3817295503065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_518",
+        "name": "扬州盐商住宅（含周宅、廖宅）",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.439842972083,
+          32.3804970707502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_519",
+        "name": "匏庐",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.42437965411,
+          32.3842974787714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_520",
+        "name": "扬州文昌阁",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.421649854971,
+          32.3903057002089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_521",
+        "name": "武当行宫",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.433412010307,
+          32.3938958573329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_522",
+        "name": "准提寺",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.433874826341,
+          32.3968804236582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_523",
+        "name": "蔚圃",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.435216930741,
+          32.3864993483011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_524",
+        "name": "冬荣园",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.438813150573,
+          32.3940991637715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_525",
+        "name": "梅花书院",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.434264082724,
+          32.3849526950471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_526",
+        "name": "扬州麦粉厂旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.439533596588,
+          32.4048657335705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_527",
+        "name": "华氏园",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.431692252622,
+          32.3928639344995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_528",
+        "name": "树人堂",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.433685906208,
+          32.3574848094449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_529",
+        "name": "天宁寺",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.425929346944,
+          32.3965183504521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_530",
+        "name": "天山汉墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.418671311012,
+          32.4199990514828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_531",
+        "name": "隋炀帝陵",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.385374328422,
+          32.4164484061181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_532",
+        "name": "阮家祠、墓",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.424394155166,
+          32.3874580685297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_533",
+        "name": "胡笔江故居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.533089789804,
+          32.311012161727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_534",
+        "name": "甘泉山汉墓群",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.329721288176,
+          32.4838895245878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_535",
+        "name": "郭村战斗指挥部旧址",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.434121273966,
+          32.3940397693322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_536",
+        "name": "真武庙大殿",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.75392820734,
+          32.6245114138644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_537",
+        "name": "邵伯运河码头及铁牛",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.494465298796,
+          32.5220761619743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_538",
+        "name": "董恂读书处",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.499355420329,
+          32.5250010153653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_539",
+        "name": "大桥徐氏宅",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.697801620963,
+          32.3636126873331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_540",
+        "name": "仪征天宁寺塔",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.17382108672,
+          32.2609154230832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_541",
+        "name": "仪征鼓楼",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.171435733598,
+          32.2638387550223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_542",
+        "name": "神墩遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.190705724217,
+          32.4621174788199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_543",
+        "name": "郭山遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.289721941475,
+          32.3662968700167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_544",
+        "name": "仪征东门水门遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.185329594535,
+          32.2637783618248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_545",
+        "name": "镇国寺塔",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.419335895871,
+          32.7688295953076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_546",
+        "name": "文游台",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.435394067227,
+          32.7906949771325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_547",
+        "name": "高邮城墙及奎楼（北门瓮城遗址）",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.421535045441,
+          32.7840052543253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_548",
+        "name": "周邶墩遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.407651338638,
+          32.4157900592067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_549",
+        "name": "净土寺塔",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.435584790557,
+          32.7694231799838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_550",
+        "name": "清真寺",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.223350950693,
+          32.6801073999204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_551",
+        "name": "华中雪枫大学旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.407126447928,
+          33.0012892780586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_552",
+        "name": "金墩、竹墩、镇墩",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.730954627345,
+          32.6235178516331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_553",
+        "name": "周恩来青少年读书处",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.296011618644,
+          33.2286309404259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_554",
+        "name": "刘氏五志堂",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.450554840328,
+          32.418428876857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_555",
+        "name": "同松药房",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.458885076928,
+          32.4290575010707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_556",
+        "name": "朱氏宗祠",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.427206378082,
+          32.3858668218153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_557",
+        "name": "宝应书院",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.298157986904,
+          33.2266844065913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_558",
+        "name": "周恩来童年读书处旧址",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.005705615313,
+          33.5838941782575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_559",
+        "name": "清江文庙",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.025767646999,
+          33.586246912455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_560",
+        "name": "韩信城遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.963819082379,
+          33.5545898020384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_561",
+        "name": "关天培祠墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.134889379803,
+          33.4994525131443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_562",
+        "name": "中共中央华中分局旧址",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.137775132086,
+          33.4939580235465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_563",
+        "name": "吴承恩墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.166216053591,
+          33.4357605553676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_564",
+        "name": "八十二烈士墓",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.338781700178,
+          33.6744377274536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_565",
+        "name": "琉球国京都通事郑文英墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.013695247416,
+          33.6147686611345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_566",
+        "name": "漂母墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.941408543417,
+          33.5264270435775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_567",
+        "name": "甘罗城遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.93127047026,
+          33.532763234501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_568",
+        "name": "双金闸",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.880320632679,
+          33.5578567508825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_569",
+        "name": "雪枫烈士陵园",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.140404119896,
+          33.5063651495383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_570",
+        "name": "铁牛",
+        "type": "heritage_point",
+        "category": "石刻及其他"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.140404119896,
+          33.5063651495383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_571",
+        "name": "龟山遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.53132567162,
+          33.1158234353315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_572",
+        "name": "高良涧进水闸",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.82442436714,
+          33.2868396710644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_573",
+        "name": "三河闸",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.73350029573,
+          33.0790484938827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_574",
+        "name": "二河闸",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.874407475449,
+          33.3342859126297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_575",
+        "name": "东阳城遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.835966348911,
+          32.9520761625566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_576",
+        "name": "大云山汉墓群",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.836327370764,
+          32.97197932793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_577",
+        "name": "牟起墩遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.791043824337,
+          32.8895473586063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_578",
+        "name": "宋墩遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.010587995331,
+          32.915058926385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_579",
+        "name": "隆昌寺",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.077422554711,
+          32.124941250129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_580",
+        "name": "赵伯先墓",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.441676744041,
+          32.1743506128176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_581",
+        "name": "焦山炮台遗址",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.4739089056,
+          32.2351164847053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_582",
+        "name": "“五卅” 演讲厅",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及革命文物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.418052191047,
+          32.2071385596028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_583",
+        "name": "赛珍珠旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.422125427481,
+          32.1983767443791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_584",
+        "name": "镇江商会旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.419928830661,
+          32.2086347061653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_585",
+        "name": "莲花洞遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.42954267269,
+          32.1619464054949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_586",
+        "name": "龙脉团山遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.39825479548,
+          32.1726843365515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_587",
+        "name": "山巷清真寺",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.425737188443,
+          32.2068992810914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_588",
+        "name": "金山寺",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.403258290915,
+          32.2110186636989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_589",
+        "name": "救生会旧址（含西津渡救生码头遗址）",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.419137721806,
+          32.2103141069776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_590",
+        "name": "广肇公所",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.420416221986,
+          32.2087091671359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_591",
+        "name": "镇江合作蚕种场旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.379167775452,
+          32.1807779016905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_592",
+        "name": "陆小波旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.426414579354,
+          32.2092586366203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_593",
+        "name": "京口闸遗址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.429375685525,
+          32.2094575617845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_594",
+        "name": "崇实女中旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.422775305875,
+          32.2016754653724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_595",
+        "name": "世界红卍字会江苏省会旧址",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.417569686817,
+          32.2084690298338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_596",
+        "name": "宗泽墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.481683707314,
+          32.2033493113409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_597",
+        "name": "五柳堂",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.439875261378,
+          32.2046305579037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_598",
+        "name": "张云鹏旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.437348801411,
+          32.2069766442131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_599",
+        "name": "江苏省镇江图书馆",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.443190556281,
+          32.1940664428739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_600",
+        "name": "油库墩土墩墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.501980094569,
+          32.0046408338198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_601",
+        "name": "船山炮台遗址",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.473632742205,
+          32.2351680519274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_602",
+        "name": "新四军四县联合抗日会议旧址",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.353308228011,
+          31.9105048033386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_603",
+        "name": "段山墩遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.698054678045,
+          32.1300798161391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_604",
+        "name": "冷御秋旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.611241200702,
+          32.0889828678951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_605",
+        "name": "魏家墩土墩墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.647038770097,
+          32.1531747595157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_606",
+        "name": "四角墩土墩墓群",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.490423790161,
+          32.0680737482975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_607",
+        "name": "赵子泗墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.647581583097,
+          32.1761992485144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_608",
+        "name": "朱氏宗祠",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.587612847002,
+          32.113372639678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_609",
+        "name": "赵伯先旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.653239326604,
+          32.1867339131862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_610",
+        "name": "陆小波墓",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.426414579354,
+          32.2092586366203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_611",
+        "name": "延陵季子碑",
+        "type": "heritage_point",
+        "category": "石刻及其他"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.431020539995,
+          31.8855075694933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_612",
+        "name": "总前委暨三野司令部旧址",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.562099227993,
+          31.9903757858538
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_613",
+        "name": "狮子山土墩墓群",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.415038298243,
+          32.1991159138304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_614",
+        "name": "开泰桥",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.559824044048,
+          31.9837388000339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_615",
+        "name": "张氏宗祠大殿",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.765038032864,
+          32.1248205765801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_616",
+        "name": "华阳洞摩崖题刻",
+        "type": "heritage_point",
+        "category": "石窟寺及石刻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.305067414665,
+          31.7882768719632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_617",
+        "name": "见月和尚墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.074543808762,
+          32.1271614626367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_618",
+        "name": "苏南抗日胜利纪念碑",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.29079103767,
+          31.7824925038437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_619",
+        "name": "杨泗洪墓",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.294761240568,
+          33.9346255365773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_620",
+        "name": "极乐律院",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.288370514467,
+          33.9548030933444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_621",
+        "name": "宿迁文庙大成殿",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.693935286626,
+          34.2250247827661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_622",
+        "name": "宿迁耶稣堂",
+        "type": "heritage_point",
+        "category": "近现代建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.287205414752,
+          33.9470128128899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_623",
+        "name": "洋河酒厂地下酒窖",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.372406936906,
+          33.7791505050536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_624",
+        "name": "道生碱店",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.289830609421,
+          33.9490944572211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_625",
+        "name": "朱家岗战斗烈士墓",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.348530271988,
+          32.0233328793473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_626",
+        "name": "顺山集遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.162139035414,
+          33.5708318890992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_627",
+        "name": "凌城遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.097077643987,
+          33.8213499131485
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_628",
+        "name": "抗大五分校旧址",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.109686277572,
+          33.3754046931188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_629",
+        "name": "宋曹旧居",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.125433881576,
+          33.3777552276252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_630",
+        "name": "陆秀夫祠",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.125814049206,
+          33.376051761788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_631",
+        "name": "郝氏宗祠及住宅",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.155239752902,
+          33.3566893630816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_632",
+        "name": "苏中四分区抗日烈士纪念碑",
+        "type": "heritage_point",
+        "category": "近现代遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.913838980146,
+          33.2403541650646
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_633",
+        "name": "东明电气公司旧址",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.301152074053,
+          32.8413652641361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_634",
+        "name": "富安明代建筑群",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.084242994063,
+          34.1445358102342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_635",
+        "name": "冯道立旧居",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.171631063563,
+          32.7149610915681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_636",
+        "name": "鲍氏大楼",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.395187305461,
+          32.7235535194777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_637",
+        "name": "开庄遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.147142515806,
+          32.6677429854495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_638",
+        "name": "卢秉枢旧居",
+        "type": "heritage_point",
+        "category": "近现代重要史迹及代表性建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.352398454442,
+          32.7689606472991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_639",
+        "name": "草堰石闸",
+        "type": "heritage_point",
+        "category": "古建筑及历史纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.283597670788,
+          32.9385587588225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_640",
+        "name": "盐阜区抗日阵亡将士纪念塔",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.148879417484,
+          33.3859064144077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_641",
+        "name": "顾正红烈士旧居",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.952593467467,
+          33.8649180001109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_642",
+        "name": "华中鲁迅艺术学院烈士墓",
+        "type": "heritage_point",
+        "category": "近现代历史遗迹及革命纪念建筑物"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.044537845015,
+          33.7334071239379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_643",
+        "name": "草堰口墓群",
+        "type": "heritage_point",
+        "category": "古墓葬"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.926777983482,
+          33.6121023204912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_644",
+        "name": "朦胧塔",
+        "type": "heritage_point",
+        "category": "古建筑"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.727359889964,
+          33.6208760411059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_645",
+        "name": "云梯关遗址",
+        "type": "heritage_point",
+        "category": "古遗址"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.636454146917,
+          33.966356878359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_2000",
+        "name": "吕梁洪遗址",
+        "type": "heritage_point",
+        "category": "水利工程遗产"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.3918,
+          34.1989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_2001",
+        "name": "荆山桥遗址",
+        "type": "heritage_point",
+        "category": "古建筑（水利工程遗产·桥梁）"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.3172,
+          34.3108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "point_2002",
+        "name": "窑湾古镇（窑湾镇历史街区）",
+        "type": "heritage_point",
+        "category": "运河聚落遗产"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.0964,
+          34.1519
+        ]
+      }
+    }
   ]
 }
